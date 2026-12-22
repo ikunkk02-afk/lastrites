@@ -1,0 +1,55 @@
+{
+  "name": "Mourning Hall Decor",
+  "icon": "lastrites:tablet",
+  "category": "lastrites:hall",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Layout & Light Sources",
+      "text": "Keep a clear central aisle leading to the altar, spirit tablet, and $(l:memorial)portrait$(), with space in front for incense and a brazier.$(br2)$(h)Emissive Decor$()$(br)▪ Light 12: Votive Lamp, Brazier, Lantern, Soul Lamp$(br)▪ Light 9: Candle, Paper Lotus Lamp$(br2)These also satisfy the block-light bonus for $(l:home)Feng Shui$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Spirit Tablet & Memorial",
+      "recipe": "lastrites:tablet",
+      "recipe2": "lastrites:memorial"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Fruit Plate & Offering Cup",
+      "recipe": "lastrites:fruit",
+      "recipe2": "lastrites:cup"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Candle & Votive Lamp",
+      "recipe": "lastrites:candle",
+      "recipe2": "lastrites:votive"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Funeral Drape & Couplets",
+      "recipe": "lastrites:drape",
+      "recipe2": "lastrites:elegy"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "White & Color Wreaths",
+      "recipe": "lastrites:wreath_white",
+      "recipe2": "lastrites:wreath_color"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Lantern & Soul Lamp",
+      "recipe": "lastrites:lantern",
+      "recipe2": "lastrites:soul_lamp"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Funeral Effigy & Statue",
+      "recipe": "lastrites:deceased",
+      "recipe2": "lastrites:jiangshi"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "衣冠与饰品栏",
+  "icon": "lastrites:taoist_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "五套衣冠速览",
+      "text": "同套穿 $(thing)2 件$() 激活基础效果，$(thing)4 件$() 解锁完整绝技：$(br)▪ $(l:set_taoist)道袍$()：降法器冷却、增亡灵伤、强封强镜$(br)▪ $(l:set_official)清代官服$()：减侦测、亡灵免仇恨、轻跃$(br)▪ $(l:set_mourning)白孝服$()：延礼乐上香时长范围、回血缓敌$(br)▪ $(l:set_hemp)麻衣$()：挖掘急迫、抗击退、地下自动夜视$(br)▪ $(l:set_burial)寿衣$()：卧棺回血祛毒、假死保命"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "饰品栏兼容与材质",
+      "text": "$(h)饰品栏兼容（零冲突）$()$(br)若已安装 $(item)Curios API$() 或 $(item)Accessories$()，全部五套衣冠皆可穿在对应饰品栏（头/身/腰/足），$(thing)无需占用护甲槽$()即可激活套装，亦可与原版护甲混搭计件！$(br2)$(h)材质与修理$()$(br)道袍与官服为$(item)法衣布料$()（更高护甲耐久，铁砧以金粒修理）；白孝服、麻衣、寿衣为素布料（以线修理）。"
+    }
+  ]
+}

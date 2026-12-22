@@ -1,0 +1,6 @@
+{
+  "name": "法剑与法器",
+  "description": "$(l:blades)选剑$()  ·  $(l:upgrade)升级$()  ·  $(l:blessing)修剑$()$(br2)先制法剑再附魔；锻造台升级下界合金可完整保留附魔。",
+  "icon": "lastrites:diamond_sword",
+  "sortnum": 1
+}

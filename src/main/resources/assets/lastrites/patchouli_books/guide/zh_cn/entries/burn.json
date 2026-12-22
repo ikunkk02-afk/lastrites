@@ -1,0 +1,30 @@
+{
+  "name": "焚纸与礼乐",
+  "icon": "lastrites:brazier",
+  "category": "lastrites:rites",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "火盆焚纸三档增益",
+      "text": "持纸钱或纸扎右击$(item)焚纸火盆$()焚化，除增益自身外，还会$(thing)清除 10 格内亡灵仇恨并减速$()：$(br2)▪ $(item)初档$()（纸钱/黄符纸/镇尸符）：生命恢复 I 10 秒$(br)▪ $(item)中档$()（冥币/风水纸扎/童子童女/桌椅）：生命恢复 I + 抗性 I 12 秒$(br)▪ $(thing)上档$()（纸元宝/纸宅/纸轿/纸马）：生命恢复 II 10 秒 + 抗性 I 20 秒 + 幸运 I 30 秒$(br2)$(warn)点睛纸人请先摆地上，别交给火盆！$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "焚纸火盆与方孔纸钱",
+      "recipe": "lastrites:brazier",
+      "recipe2": "lastrites:joss"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "礼乐合奏助阵",
+      "text": "以下乐器均$(item)不消耗$()，白孝服 2 件可令增益时长 +50%、范围 +3 格：$(br2)▪ $(thing)唢呐$()：8 格队友获力量 I 与迅捷 I，震慑亡灵$(br)▪ $(thing)堂鼓$()：8 格队友获抗性 I，迟缓 6 格亡灵$(br)▪ $(thing)铜钹$()：驱散 6 格队友黑暗/失明/缓慢/挖掘疲劳/虚弱，并虚弱亡灵$(br)▪ $(thing)招魂幡$()：潜行挥幡赐队友夜视（普通挥幡会聚怪）"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "堂鼓与铜钹",
+      "recipe": "lastrites:drum",
+      "recipe2": "lastrites:cymbals"
+    }
+  ]
+}

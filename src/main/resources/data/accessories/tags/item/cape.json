@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "lastrites:official_chestplate",
+    "lastrites:taoist_chestplate",
+    "lastrites:mourning_chestplate",
+    "lastrites:hemp_chestplate",
+    "lastrites:burial_chestplate"
+  ]
+}

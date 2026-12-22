@@ -1,0 +1,35 @@
+{
+  "name": "Hemp · Mining",
+  "icon": "lastrites:hemp_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonuses",
+      "text": "$(h)2 Pieces$()$(br)Passive $(thing)Haste I$(), knockback taken halved, armor durability loss halved.$(br2)$(h)4 Pieces$()$(br)Auto $(thing)Night Vision$() underground (Y < 56) or in darkness, immune to Darkness/Blindness, and repulses close undead when hit (5s CD)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Headwear & Robe",
+      "recipe": "lastrites:hemp_helmet",
+      "recipe2": "lastrites:hemp_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Leggings & Shoes",
+      "recipe": "lastrites:hemp_leggings",
+      "recipe2": "lastrites:hemp_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Synergies",
+      "entries": [
+        "lastrites:bestiary",
+        "lastrites:coffin",
+        "lastrites:clothes"
+      ],
+      "text": "Great for exploring jiangshi-infested mineshafts and digging tombs. Supports accessory slots."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Corpse Escort",
+  "icon": "lastrites:bell",
+  "category": "lastrites:spirits",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Forming a Procession",
+      "text": "Freeze a jiangshi (any of the 5 types) with a $(item)Talisman$(), then immediately use a $(thing)Spirit Bell$() on it to recruit it.$(br2)Recruit up to $(thing)8 jiangshi$() in single file:$(br)▪ Ring in air: toggle march / halt$(br)▪ Sneak-ring: halt & face you$(br)▪ Use on a follower: release (turns hostile)"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Spirit Bell & Talisman",
+      "recipe": "lastrites:bell",
+      "recipe2": "lastrites:talisman"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Travel Tips & Solo Bell",
+      "text": "$(warn)Escorted jiangshi still burn in sunlight!$() Travel at night and shelter them by day.$(br2)If you die, log out, or move > 48 blocks away, loaded followers break free after ~10s.$(br2)$(h)Without a Team$()$(br)Ringing in air lures & reveals undead within 14 blocks; sneak-ringing calms aggro and slows them."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related",
+      "entries": [
+        "lastrites:bestiary",
+        "lastrites:raise",
+        "lastrites:tools"
+      ],
+      "text": "Inspect all five jiangshi grades or raise specific grades via Yin burial."
+    }
+  ]
+}

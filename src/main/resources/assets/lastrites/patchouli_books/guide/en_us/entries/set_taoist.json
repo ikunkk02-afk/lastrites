@@ -1,0 +1,35 @@
+{
+  "name": "Taoist · Exorcism",
+  "icon": "lastrites:taoist_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonuses",
+      "text": "$(h)2 Pieces$()$(br)Ritual blade & tool cooldowns $(thing)−20%$(), undead damage dealt $(thing)+20%$().$(br2)$(h)4 Pieces$()$(br)Undead damage taken $(thing)−25%$(); auto-cleanse Weakness, Poison & Wither; $(item)Talisman freeze 7s$() and $(item)Bagua Mirror +2 dmg / +2s fire$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Headwear & Robe",
+      "recipe": "lastrites:taoist_helmet",
+      "recipe2": "lastrites:taoist_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Leggings & Shoes",
+      "recipe": "lastrites:taoist_leggings",
+      "recipe2": "lastrites:taoist_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Synergies",
+      "entries": [
+        "lastrites:blades",
+        "lastrites:tools",
+        "lastrites:bestiary"
+      ],
+      "text": "Premier combat set for shrines, jiangshi kings, and undead swarms. Supports Curios/Accessories slots."
+    }
+  ]
+}

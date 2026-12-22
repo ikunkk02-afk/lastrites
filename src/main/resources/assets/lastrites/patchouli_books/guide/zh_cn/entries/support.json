@@ -1,0 +1,30 @@
+{
+  "name": "法器与解围",
+  "icon": "lastrites:wooden_fish",
+  "category": "lastrites:arms",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "黑狗血与木鱼",
+      "text": "$(h)黑狗血瓶（消耗）$()$(br)向前 7 格泼洒：对亡灵造成 6 伤、虚弱 II 与缓慢 II（6 秒），并打断僵尸扑击；使用后返还空玻璃瓶。$(br2)$(h)木鱼（不消耗）$()$(br)敲击诵经：自身回血 1.5 点（满血时得 5 秒生命恢复），同时超度 8 格内被贴符或生命 ≤ 6 的亡灵（2 伤）。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "黑狗血与木鱼",
+      "recipe": "lastrites:blood",
+      "recipe2": "lastrites:wooden_fish"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "丧棒与招魂幡",
+      "text": "$(h)丧棒（不消耗）$()$(br)对空顿杖：震退 4.5 格内亡灵（3 伤）并获 4 秒迅捷。右击$(item)坟冢、墓碑或灵位$()致哀可得 15 秒生命恢复。$(br2)$(h)招魂幡（不消耗）$()$(br)普通挥幡将前方 12 格亡灵聚至身前、减速发光并获 6 秒抗性；$(thing)潜行挥幡$()则赐予 8 格内队友 15 秒夜视。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "丧棒与招魂幡",
+      "recipe": "lastrites:staff",
+      "recipe2": "lastrites:banner"
+    }
+  ]
+}

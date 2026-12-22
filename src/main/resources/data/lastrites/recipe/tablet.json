@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W ",
+    "WPW",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:dark_oak_planks"
+    },
+    "P": {
+      "item": "lastrites:paper"
+    }
+  },
+  "result": {
+    "id": "lastrites:tablet"
+  }
+}

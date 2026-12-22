@@ -1,0 +1,29 @@
+{
+  "name": "风水与阴气细则",
+  "icon": "lastrites:paper_pagoda",
+  "category": "lastrites:living",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "风水加分项（上限 100）",
+      "text": "▪ 四格及以上水源：$(item)+25$()$(br)▪ 六格树叶/花/树苗：$(item)+20$()$(br)▪ 正方向 9 格外有高 ≥ 3 格土石坡（靠山）：$(item)+20$()$(br)▪ 方块光照 ≥ 7：$(item)+10$()$(br)▪ 镇煞塔 / 莲花灯 / 财箱 / 临水帆船：各 $(item)+10$()（同类仅计一次）$(br)▪ 镇墓石狮：每尊 $(item)+5$()（最多 2 尊）"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "阴气与镇煞（0～100）",
+      "text": "$(h)增阴项$()$(br)▪ 墓碑/坟冢/闹鬼棺：每处风水 −10、阴气 +10（至多 3 处）$(br)▪ 灵魂沙/土：每格 +4（至多 5 格）$(br)▪ 纸扎鬼门关 +15，纸扎花轿 +10$(br2)$(h)压阴项$()$(br)▪ 镇墓石狮：每尊 −10（至多 2 尊）$(br)▪ 镇煞塔 −15，莲花灯 −10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "天时、地利与群系",
+      "text": "$(h)环境附加阴气$()$(br)▪ 夜间 +20，雷暴 +10$(br)▪ 方块光 < 5、天空光 < 4、低于海平面 12 格：各 +10$(br)▪ 沼泽、红树林沼泽、黑森林：+10$(br)▪ 深暗之域、灵魂沙峡谷：+20$(br2)阳宅阴气过高请点灯、移走墓源并摆石狮；想利用高阴气养尸见$(l:raise)验墓与起尸$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纸扎财箱与莲花灯",
+      "recipe": "lastrites:paper_treasury",
+      "recipe2": "lastrites:paper_lotus"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "lastrites:official_helmet",
+    "lastrites:taoist_helmet",
+    "lastrites:mourning_helmet",
+    "lastrites:hemp_helmet",
+    "lastrites:burial_helmet"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Feng Shui & Wards",
+  "description": "$(l:home)Basics$() · $(l:boost_fengshui)Raise Feng Shui$() · $(l:survey)Ledger$()$(br2)Step-by-step guide to reach Auspicious, Blessed, or 100 Feng Shui; pack a $(l:guardian)paper effigy$().",
+  "icon": "lastrites:paper_lotus",
+  "sortnum": 5
+}

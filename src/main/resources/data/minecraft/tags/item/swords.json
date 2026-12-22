@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "lastrites:sword",
+    "lastrites:stone_sword",
+    "lastrites:gold_sword",
+    "lastrites:iron_sword",
+    "lastrites:diamond_sword",
+    "lastrites:netherite_sword",
+    "lastrites:wood_cash_sword",
+    "lastrites:stone_cash_sword",
+    "lastrites:gold_cash_sword",
+    "lastrites:cash_sword",
+    "lastrites:diamond_cash_sword",
+    "lastrites:netherite_cash_sword"
+  ]
+}

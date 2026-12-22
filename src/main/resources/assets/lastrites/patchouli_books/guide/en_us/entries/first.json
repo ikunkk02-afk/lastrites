@@ -1,0 +1,19 @@
+{
+  "name": "First Night",
+  "icon": "lastrites:sword",
+  "category": "lastrites:start",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Nightfall Prep",
+      "text": "Pack food by day and craft a $(thing)Peachwood Sword$() plus a $(thing)Talisman$() (paper arts are $(item)not consumed$() on cast, 1s cooldown).$(br2)Short on redstone? Look for ruins, stone lions, and soul lamps on plains—the graveyard entrance chest supplies both a sword and talisman.$(br2)▪ Next: $(l:shrine)Cleanse the Shrine$()$(br)▪ Upgrades: $(l:blades)Blades & Forging$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Sword & Talisman",
+      "recipe": "lastrites:sword",
+      "recipe2": "lastrites:talisman"
+    }
+  ]
+}

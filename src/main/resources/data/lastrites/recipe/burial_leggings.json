@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CJC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:cyan_wool"
+    },
+    "J": {
+      "item": "lastrites:joss"
+    }
+  },
+  "result": {
+    "id": "lastrites:burial_leggings"
+  }
+}

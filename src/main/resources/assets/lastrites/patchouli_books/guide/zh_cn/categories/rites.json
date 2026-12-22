@@ -1,0 +1,6 @@
+{
+  "name": "收殓与出殡",
+  "description": "$(l:remains)取物收殓$()  ·  $(l:coffin)入殓卧棺$()  ·  $(l:procession)抬棺出殡$()$(br2)取遗物与收殓互不替代；立碑、遗像、上香与焚纸皆在此卷。",
+  "icon": "lastrites:coffin_pine",
+  "sortnum": 3
+}

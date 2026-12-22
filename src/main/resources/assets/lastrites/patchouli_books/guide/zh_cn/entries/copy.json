@@ -1,0 +1,19 @@
+{
+  "name": "补领手札",
+  "icon": "lastrites:paper",
+  "category": "lastrites:start",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "获取与补做",
+      "text": "首次以非旁观模式进入世界时会获赠一本《身后事手札》，老存档同样发放。若背包已满请留意脚下。$(br2)若手札遗失，或想赠予联机队友，只需一本原版书与一张纸无序合成即可。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "手札合成",
+      "recipe": "lastrites:guide",
+      "text": "创造模式也可直接在「身后事」物品栏首格领取。"
+    }
+  ]
+}

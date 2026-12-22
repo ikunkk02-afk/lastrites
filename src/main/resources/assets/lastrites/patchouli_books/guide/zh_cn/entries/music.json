@@ -1,0 +1,42 @@
+{
+  "name": "遗迹古乐与唱片",
+  "icon": "lastrites:music_disc_dirge_second",
+  "category": "lastrites:start",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "遗迹随机古乐",
+      "text": "踏入$(thing)荒冢、中式灵堂或义庄$()范围时，会自动压低原版背景音并平滑淡入四首礼乐之一，离开遗迹后自动淡出。$(br2)$(h)如何收藏唱片$()$(br)▪ $(item)遗迹宝箱$()：荒冢棺底箱、灵堂棺底箱（65% 概率）与义庄补给箱（必得 1 张随机唱片）；$(br)▪ $(item)道士交易$()：4 级专家售两张哀乐唱片，5 级大师售葬礼进行曲与大悲咒。$(br2)放入原版$(thing)唱片机$()即可随时播放！"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "哀乐 · 第一遍",
+      "item": "lastrites:music_disc_dirge_first",
+      "text": "$(h)中国人民解放军军乐团 · 罗浪编曲$()$(br2)庄严肃穆的初遍礼乐（约 1 分 14 秒），比较器输出强度 11。$(br2)获取：三大遗迹宝箱、4 级专家$(l:trade)道士$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "哀乐 · 第二遍",
+      "item": "lastrites:music_disc_dirge_second",
+      "text": "$(h)中国人民解放军军乐团 · 罗浪编曲$()$(br2)完整绵长的第二遍哀乐（约 21 分 30 秒），适合布置灵堂长久守灵播放，比较器输出强度 12。$(br2)获取：三大遗迹宝箱、4 级专家$(l:trade)道士$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "葬礼进行曲",
+      "item": "lastrites:music_disc_funeral_march",
+      "text": "$(h)中国人民解放军军乐团 · 李桐树曲$()$(br2)低沉庄重的仪仗进行曲（约 21 分 36 秒），适合$(l:procession)出殡送行$()与墓园守夜，比较器输出强度 13。$(br2)获取：三大遗迹宝箱、5 级大师$(l:trade)道士$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "大悲咒",
+      "item": "lastrites:music_disc_great_compassion",
+      "text": "$(h)般禅梵唱妙音组 · 大悲咒$()$(br2)清净悠远的梵唱诵经（约 29 分 46 秒），置于灵堂、佛堂或阳宅播放尤显宁和，比较器输出强度 14。$(br2)获取：三大遗迹宝箱、5 级大师$(l:trade)道士$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "播放小贴士",
+      "text": "▪ 遗迹环境古乐不与原版「音乐」滑块绑定，即使关闭游戏背景音乐也会正常播放；与唱片机一同跟随「$(item)唱片机/音符盒$()」音量调节。$(br2)▪ 在三大遗迹中停留至当前曲目播完后，间隔片刻会自动随机续播另一首不重复的古乐。$(br2)▪ 创造模式可在「身后事」物品栏末尾直接领取全部四张唱片。"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "structures": [
+    {
+      "structure": "lastrites:graveyard",
+      "weight": 5
+    },
+    {
+      "structure": "lastrites:mourning_hall",
+      "weight": 3
+    },
+    {
+      "structure": "lastrites:mortuary",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "lastrites:ritual_spread",
+    "spacing": 16,
+    "separation": 9,
+    "salt": 7846259,
+    "other_surface_buffer": 4,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 10
+    },
+    "extra_exclusions": [
+      { "other_set": "minecraft:woodland_mansions", "chunk_count": 8 },
+      { "other_set": "minecraft:pillager_outposts", "chunk_count": 4 },
+      { "other_set": "minecraft:ruined_portals", "chunk_count": 4 },
+      { "other_set": "minecraft:swamp_huts", "chunk_count": 4 },
+      { "other_set": "minecraft:igloos", "chunk_count": 4 },
+      { "other_set": "minecraft:trail_ruins", "chunk_count": 4 },
+      { "other_set": "minecraft:desert_pyramids", "chunk_count": 4 },
+      { "other_set": "minecraft:jungle_temples", "chunk_count": 4 }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lastrites:item/music_disc_dirge_second"
+  }
+}

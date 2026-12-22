@@ -1,0 +1,18 @@
+{
+  "name": "Outfits & Accessory Slots",
+  "icon": "lastrites:taoist_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Five Ceremonial Sets",
+      "text": "Wear $(thing)2 pieces$() for base perks, $(thing)4 pieces$() for full powers:$(br)▪ $(l:set_taoist)Taoist$(): faster cooldowns, +undead dmg, stronger seals$(br)▪ $(l:set_official)Qing Official$(): undead stealth & Jump Boost$(br)▪ $(l:set_mourning)White Mourning$(): longer/wider rituals & healing$(br)▪ $(l:set_hemp)Coarse Hemp$(): Haste, stability, cave Night Vision$(br)▪ $(l:set_burial)Burial Shroud$(): coffin healing & Feign Death"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Curios / Accessories",
+      "text": "$(h)Zero Armor Conflict$()$(br)With $(item)Curios API$() or $(item)Accessories$() installed, all 5 sets equip into accessory slots (head/body/belt/feet) $(thing)without occupying armor slots$()—and mixed armor + accessory pieces count seamlessly toward set totals!$(br2)$(h)Materials$()$(br)Taoist & Official use $(item)Ritual Cloth$() (Gold Nugget repair); Mourning, Hemp & Burial use Cloth (String repair)."
+    }
+  ]
+}

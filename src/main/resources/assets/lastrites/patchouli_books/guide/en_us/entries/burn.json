@@ -1,0 +1,30 @@
+{
+  "name": "Brazier & Music",
+  "icon": "lastrites:brazier",
+  "category": "lastrites:rites",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Three Brazier Buff Tiers",
+      "text": "Burn paper offerings or papercraft in a $(item)Brazier$() to $(thing)calm & slow undead within 10 blocks$() and buff yourself:$(br2)▪ $(item)Basic$() (Joss/Yellow Paper/Talisman): Regen I 10s$(br)▪ $(item)Mid$() (Banknote/Feng Shui & figure crafts): Regen I + Resistance I 12s$(br)▪ $(thing)Grand$() (Ingot/Paper House/Chair/Horse): Regen II 10s + Resistance I 20s + Luck I 30s$(br2)$(warn)Place Paper Boy/Girl on the ground to awaken—don't burn them!$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Brazier & Joss Paper",
+      "recipe": "lastrites:brazier",
+      "recipe2": "lastrites:joss"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ritual Instruments",
+      "text": "All instruments are $(item)reusable$() (Mourning 2pc adds +50% duration & +3 block reach):$(br2)▪ $(thing)Suona$(): Strength I & Speed I (8b) + slows undead$(br)▪ $(thing)Drum$(): Resistance I (8b) + slows undead (6b)$(br)▪ $(thing)Cymbals$(): clears Darkness/Blindness/Slowness/Fatigue/Weakness (6b) + weakens undead$(br)▪ $(thing)Soul Banner$(): sneak-use for Night Vision"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Drum & Cymbals",
+      "recipe": "lastrites:drum",
+      "recipe2": "lastrites:cymbals"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.shouyun.lastrites.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BodyPoseMixin",
+    "SwordGripMixin",
+    "RestCameraMixin",
+    "RestEyeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "SealMixin",
+    "SwordSweepMixin"
+  ]
+}

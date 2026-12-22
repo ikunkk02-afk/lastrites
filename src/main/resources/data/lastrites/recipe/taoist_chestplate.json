@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "Y Y",
+    "YTY",
+    "YYY"
+  ],
+  "key": {
+    "Y": {
+      "item": "minecraft:yellow_wool"
+    },
+    "T": {
+      "item": "lastrites:talisman"
+    }
+  },
+  "result": {
+    "id": "lastrites:taoist_chestplate"
+  }
+}

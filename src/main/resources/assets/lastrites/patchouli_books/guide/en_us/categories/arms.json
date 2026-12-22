@@ -1,0 +1,6 @@
+{
+  "name": "Blades & Tools",
+  "description": "$(l:blades)Blades$() · $(l:upgrade)Smithing$() · $(l:blessing)Cinnabar$()$(br2)Craft your ritual blade before enchanting; smithing keeps all enchants.",
+  "icon": "lastrites:diamond_sword",
+  "sortnum": 1
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Official · Stealth",
+  "icon": "lastrites:official_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonuses",
+      "text": "$(h)2 Pieces$()$(br)Undead detection range reduced by $(thing)40%$().$(br2)$(h)4 Pieces$()$(br)Undead $(thing)ignore you unless provoked$(), plus passive Jump Boost I."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Headwear & Robe",
+      "recipe": "lastrites:official_helmet",
+      "recipe2": "lastrites:official_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Leggings & Shoes",
+      "recipe": "lastrites:official_leggings",
+      "recipe2": "lastrites:official_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Synergies",
+      "entries": [
+        "lastrites:ruins",
+        "lastrites:escort",
+        "lastrites:clothes"
+      ],
+      "text": "Ideal for looting haunted structures at night or escorting jiangshi safely. Supports accessory slots."
+    }
+  ]
+}

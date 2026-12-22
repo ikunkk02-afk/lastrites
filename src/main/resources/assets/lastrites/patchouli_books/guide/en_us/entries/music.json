@@ -1,0 +1,42 @@
+{
+  "name": "Ruin Music & Discs",
+  "icon": "lastrites:music_disc_dirge_second",
+  "category": "lastrites:start",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Ambient Ruin Music",
+      "text": "Entering a $(thing)Graveyard, Mourning Hall, or Mortuary$() smoothly fades in one of four ceremonial tracks at random, fading out again once you leave.$(br2)$(h)Collecting Music Discs$()$(br)▪ $(item)Ruin Chests$(): Graveyard crypt & Mourning Hall under-coffin chests (65% chance), and Mortuary supply chests (guaranteed 1 random disc);$(br)▪ $(item)Taoist Trades$(): Lv 4 Expert sells Dirge I & II; Lv 5 Master sells Funeral March & Great Compassion.$(br2)Insert into any $(thing)Jukebox$() to play anytime!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Dirge I",
+      "item": "lastrites:music_disc_dirge_first",
+      "text": "$(h)PLA Military Band · Arr. Luo Lang$()$(br2)Solemn opening funeral dirge (~1m 14s), comparator output 11.$(br2)Found in ruin chests and Lv 4 Expert $(l:trade)Taoist$() trades."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Dirge II",
+      "item": "lastrites:music_disc_dirge_second",
+      "text": "$(h)PLA Military Band · Arr. Luo Lang$()$(br2)Extended ceremonial dirge (~21m 30s) suited for long mourning-hall vigils, comparator output 12.$(br2)Found in ruin chests and Lv 4 Expert $(l:trade)Taoist$() trades."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Funeral March",
+      "item": "lastrites:music_disc_funeral_march",
+      "text": "$(h)PLA Military Band · Li Tongshu$()$(br2)Processional funeral march (~21m 36s), fitting for $(l:procession)processions$() and cemetery vigils, comparator output 13.$(br2)Found in ruin chests and Lv 5 Master $(l:trade)Taoist$() trades."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Great Compassion",
+      "item": "lastrites:music_disc_great_compassion",
+      "text": "$(h)Chan Chanting Ensemble$()$(br2)Serene Buddhist chant (~29m 46s) for temples, shrines, and auspicious homes, comparator output 14.$(br2)Found in ruin chests and Lv 5 Master $(l:trade)Taoist$() trades."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Playback Tips",
+      "text": "▪ Ruin ambient music is independent of the vanilla Music slider—it still plays even with Music muted, and follows the $(item)Jukebox/Note Blocks$() volume slider alongside music discs.$(br2)▪ Staying inside a ruin after a track ends queues another random non-repeating track after a short quiet pause.$(br2)▪ All four discs are also available at the end of the Last Rites creative tab."
+    }
+  ]
+}

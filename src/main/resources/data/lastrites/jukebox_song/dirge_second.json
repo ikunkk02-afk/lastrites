@@ -1,0 +1,8 @@
+{
+  "comparator_output": 12,
+  "description": {
+    "translate": "jukebox_song.lastrites.dirge_second"
+  },
+  "length_in_seconds": 1291.0,
+  "sound_event": "lastrites:music.dirge_second"
+}

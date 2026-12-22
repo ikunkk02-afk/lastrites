@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "G G",
+    "PPP"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_nugget"
+    },
+    "P": {
+      "item": "lastrites:joss"
+    }
+  },
+  "result": {
+    "id": "lastrites:ingot",
+    "count": 2
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "法剑与锻造",
+  "icon": "lastrites:diamond_cash_sword",
+  "category": "lastrites:arms",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "两系六质法剑",
+      "text": "木、石、金、铁、钻石原版剑皆可按后页制成同材质法剑，普攻、耐久与铁砧修理材料跟随原版，右击施展镇尸剑技：$(br2)▪ $(thing)桃木剑 · 朱焰斩$()：6 格内至多 3 只，每只 7 伤并击退。$(br)▪ $(thing)铜钱剑 · 金轮十字斩$()：8 格内至多 2 只，每只 9 伤。$(br2)$(tip)副手持盾时潜行右击$()出剑技；同系不同材质共享冷却。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "钻石法剑",
+      "recipe": "lastrites:diamond_sword",
+      "recipe2": "lastrites:diamond_cash_sword"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "附魔与获取提示",
+      "text": "$(warn)先制法剑，再附魔！$()工作台改造不会保留原版剑的附魔与命名。$(br2)镇魂坛净化奖励的铜钱剑为$(item)铁质$()；旧版「木质桃木剑改制铁质铜钱剑」配方依然保留（见末页）。$(br2)▪ $(l:upgrade)锻造台升级下界合金$()$(br)▪ $(l:blessing)副手朱砂修剑开光$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "木质法剑",
+      "recipe": "lastrites:sword",
+      "recipe2": "lastrites:wood_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "石质法剑",
+      "recipe": "lastrites:stone_sword",
+      "recipe2": "lastrites:stone_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "金质法剑",
+      "recipe": "lastrites:gold_sword",
+      "recipe2": "lastrites:gold_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "铁质法剑",
+      "recipe": "lastrites:iron_sword",
+      "recipe2": "lastrites:iron_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "旧式铜钱剑与朱砂",
+      "recipe": "lastrites:cash_sword",
+      "recipe2": "lastrites:cinnabar"
+    }
+  ]
+}

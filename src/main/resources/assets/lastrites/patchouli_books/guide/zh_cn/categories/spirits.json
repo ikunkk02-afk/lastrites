@@ -1,0 +1,6 @@
+{
+  "name": "镇尸与赶尸",
+  "description": "$(l:tools)遇袭解围$()  ·  $(l:escort)赶尸$()  ·  $(l:bestiary)尸种图鉴$()$(br2)守门弹墨线，遇袭先贴符；养尸可唤醒四等尸种。",
+  "icon": "lastrites:bell",
+  "sortnum": 2
+}

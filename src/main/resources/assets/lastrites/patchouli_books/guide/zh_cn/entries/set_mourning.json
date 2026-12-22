@@ -1,0 +1,35 @@
+{
+  "name": "白孝服 · 送行",
+  "icon": "lastrites:mourning_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "套装效果",
+      "text": "$(h)2 件效果$()$(br)焚纸、上香与礼乐器增益时长 $(thing)+50%$()，作用范围 $(thing)+3 格$()。$(br2)$(h)4 件效果$()$(br)靠近墓碑、供桌、灵位或镇魂坛时缓慢回血；每次吹奏礼乐器额外自疗 2 点并减速 10 格内亡灵。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "孝帽与孝衫",
+      "recipe": "lastrites:mourning_helmet",
+      "recipe2": "lastrites:mourning_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "孝裙与白布鞋",
+      "recipe": "lastrites:mourning_leggings",
+      "recipe2": "lastrites:mourning_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "实战搭配",
+      "entries": [
+        "lastrites:burn",
+        "lastrites:memorial",
+        "lastrites:procession"
+      ],
+      "text": "联机团队辅助与盛大出殡仪式核心套装。支持饰品栏穿戴。"
+    }
+  ]
+}

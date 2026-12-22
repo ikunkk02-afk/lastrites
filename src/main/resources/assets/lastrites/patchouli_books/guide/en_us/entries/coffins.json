@@ -1,0 +1,43 @@
+{
+  "name": "Coffins & Tombs",
+  "icon": "lastrites:coffin_red",
+  "category": "lastrites:hall",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Five Coffin Variants",
+      "text": "Pine, Black, Red, Carved, and Nanmu coffins all support $(l:coffin)burial, resting, and processions$(). Player-crafted black coffins are never haunted.$(br2)Frame a cemetery with a Tomb Gate and Guardian Lions, keeping a 2×3 path clear. $(warn)Graves & gravestones raise Yin$()—build tombs away from beds."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Black & Red Coffins",
+      "recipe": "lastrites:coffin_black",
+      "recipe2": "lastrites:coffin_red"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Carved & Nanmu Coffins",
+      "recipe": "lastrites:coffin_carved",
+      "recipe2": "lastrites:coffin_nanmu"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Tomb Gate & Stone Altar",
+      "recipe": "lastrites:gate",
+      "recipe2": "lastrites:stone_table"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Grave & Gravestone",
+      "recipe": "lastrites:grave",
+      "recipe2": "lastrites:stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Pine Coffin & Lion",
+      "recipe": "lastrites:coffin_pine",
+      "recipe2": "lastrites:lion"
+    }
+  ]
+}

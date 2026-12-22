@@ -1,0 +1,54 @@
+{
+  "name": "Blades & Forging",
+  "icon": "lastrites:diamond_cash_sword",
+  "category": "lastrites:arms",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Two Families, Six Tiers",
+      "text": "Convert Wood through Diamond swords into matching ritual blades. Melee stats, durability, and anvil repairs match vanilla while adding right-click arts:$(br2)▪ $(thing)Peachwood (Ember Arc)$(): 6 blocks, up to 3 undead, 7 dmg + knockback.$(br)▪ $(thing)Coin Sword (Coin Cross)$(): 8 blocks, up to 2 undead, 9 dmg.$(br2)$(tip)Sneak-use with a shield$(); same-family tiers share cooldown."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Diamond Blades",
+      "recipe": "lastrites:diamond_sword",
+      "recipe2": "lastrites:diamond_cash_sword"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Enchanting & Notes",
+      "text": "$(warn)Craft first, enchant after!$() Crafting table upgrades do not preserve vanilla sword enchantments.$(br2)Shrine rewards grant an $(item)Iron Coin Sword$(). The classic wooden-peachwood-to-iron-coin recipe still works (last page).$(br2)▪ $(l:upgrade)Netherite Smithing$()$(br)▪ $(l:blessing)Cinnabar Consecration$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Wooden Blades",
+      "recipe": "lastrites:sword",
+      "recipe2": "lastrites:wood_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Stone Blades",
+      "recipe": "lastrites:stone_sword",
+      "recipe2": "lastrites:stone_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Golden Blades",
+      "recipe": "lastrites:gold_sword",
+      "recipe2": "lastrites:gold_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Iron Blades",
+      "recipe": "lastrites:iron_sword",
+      "recipe2": "lastrites:iron_cash_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Classic Coin Sword & Cinnabar",
+      "recipe": "lastrites:cash_sword",
+      "recipe2": "lastrites:cinnabar"
+    }
+  ]
+}

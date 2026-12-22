@@ -1,0 +1,6 @@
+{
+  "name": "Rites & Processions",
+  "description": "$(l:remains)Recovery$() · $(l:coffin)Burial$() · $(l:procession)Procession$()$(br2)Reclaiming gear, shrouding bodies, resting in coffins, and funerals.",
+  "icon": "lastrites:coffin_pine",
+  "sortnum": 3
+}

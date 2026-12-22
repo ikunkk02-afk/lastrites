@@ -1,0 +1,19 @@
+{
+  "name": "Replacing This Guide",
+  "icon": "lastrites:paper",
+  "category": "lastrites:start",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Free Copy & Crafting",
+      "text": "Every non-spectator player receives one copy upon first login, including existing worlds. Check your feet if your inventory was full.$(br2)Lost your copy or want extras for friends? Shapeless-craft one vanilla Book with one Paper."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Guide Book Recipe",
+      "recipe": "lastrites:guide",
+      "text": "Also available as the first item in the Last Rites creative tab."
+    }
+  ]
+}

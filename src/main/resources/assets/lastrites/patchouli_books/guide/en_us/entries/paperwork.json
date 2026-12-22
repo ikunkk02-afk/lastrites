@@ -1,0 +1,31 @@
+{
+  "name": "Houses, Horses & Sedans",
+  "icon": "lastrites:paper_house",
+  "category": "lastrites:hall",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Ceremonial Papercraft",
+      "text": "Paper Houses, Horses, Sedan Chairs, and Furniture can be placed as decor or burned in a $(l:burn)Brazier$() for top/mid-tier buffs.$(br2)$(warn)Two Sedan Items$(): $(thing)Paper Chair$() is decor/brazier fuel, while $(thing)Paper Sedan Chair$() (next page) adds +10 Yin when placed for $(l:raise)corpse raising$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Paper House & Horse",
+      "recipe": "lastrites:paper_house",
+      "recipe2": "lastrites:paper_horse"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Paper Chair & Yin Sedan",
+      "recipe": "lastrites:paper_chair",
+      "recipe2": "lastrites:paper_sedan"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Furniture & Treasure Chest",
+      "recipe": "lastrites:paper_furniture",
+      "recipe2": "lastrites:paper_treasury"
+    }
+  ]
+}

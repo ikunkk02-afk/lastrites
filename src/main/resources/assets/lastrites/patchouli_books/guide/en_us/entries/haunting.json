@@ -1,0 +1,18 @@
+{
+  "name": "Haunted Gravestones",
+  "icon": "lastrites:grave",
+  "category": "lastrites:rites",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Restless Spirits",
+      "text": "Unpacified death graves emit soul fire and smoke after $(thing)~5 minutes$(). Any player within 24 blocks can trigger a jiangshi rise ($(warn)even by day$(), 1m cooldown).$(br2)$(h)How to Pacify$()$(br)▪ Reclaim drops with an empty hand; or$(br)▪ Offer $(item)Incense, Cinnabar, Joss, Banknote, or Ingot$() on the stone, or break it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Three Rising Sources",
+      "text": "$(h)Diagnosing Undead Spawns$()$(br2)▪ $(thing)Smoking gravestone$() → Unpacified death grave; see $(l:remains)Recovery$() (Burial 4pc prevents haunting).$(br2)▪ $(thing)Coffin opening at night$() → Haunted ruin coffin; see $(l:ruins)Nailing Coffins$().$(br2)▪ $(thing)Intentional raising$() → Bell on burial soil; see $(l:raise)Divination$()."
+    }
+  ]
+}

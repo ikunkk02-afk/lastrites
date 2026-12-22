@@ -1,0 +1,35 @@
+{
+  "name": "Mourning · Support",
+  "icon": "lastrites:mourning_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonuses",
+      "text": "$(h)2 Pieces$()$(br)Brazier, incense, and instrument buff duration $(thing)+50%$(), reach $(thing)+3 blocks$().$(br2)$(h)4 Pieces$()$(br)Regenerate near graves, altars, tablets, or shrines; playing instruments heals 2 HP and slows undead within 10 blocks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Headwear & Robe",
+      "recipe": "lastrites:mourning_helmet",
+      "recipe2": "lastrites:mourning_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Leggings & Shoes",
+      "recipe": "lastrites:mourning_leggings",
+      "recipe2": "lastrites:mourning_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Synergies",
+      "entries": [
+        "lastrites:burn",
+        "lastrites:memorial",
+        "lastrites:procession"
+      ],
+      "text": "Core multiplayer support set for group battles and funeral processions. Supports accessory slots."
+    }
+  ]
+}

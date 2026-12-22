@@ -1,0 +1,30 @@
+{
+  "name": "Tools & Recovery",
+  "icon": "lastrites:wooden_fish",
+  "category": "lastrites:arms",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Black Dog Blood & Fish",
+      "text": "$(h)Black Dog Blood (Consumed)$()$(br)Splashes 7 blocks ahead: 6 dmg, Weakness II & Slowness II (6s), interrupts jiangshi lunges, and returns an empty Glass Bottle.$(br2)$(h)Wooden Fish (Reusable)$()$(br)Heals 1.5 HP (or grants 5s Regen at full health) and deals 2 damage to sealed or low-HP (≤ 6) undead within 8 blocks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Blood & Wooden Fish",
+      "recipe": "lastrites:blood",
+      "recipe2": "lastrites:wooden_fish"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Staff & Soul Banner",
+      "text": "$(h)Mourning Staff (Reusable)$()$(br)Pushes undead back within 4.5 blocks (3 dmg) and grants 4s Speed. Use on a $(item)Grave, Gravestone, or Tablet$() for 15s Regeneration.$(br2)$(h)Soul Banner (Reusable)$()$(br)Pulls undead within 12 blocks, slows/reveals them, and grants 6s Resistance; $(thing)sneak-use$() gives allies within 8 blocks 15s Night Vision."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Staff & Soul Banner",
+      "recipe": "lastrites:staff",
+      "recipe2": "lastrites:banner"
+    }
+  ]
+}

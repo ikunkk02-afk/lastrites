@@ -1,0 +1,34 @@
+{
+  "name": "纸人替死",
+  "icon": "lastrites:paper_girl",
+  "category": "lastrites:living",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "朱砂点睛与随行",
+      "text": "先在地上摆下$(item)纸扎童子或纸扎童女$()，手持$(thing)朱砂$()右击即可点睛唤醒（点睛者即主人）。$(br2)▪ $(thing)空手右击$()：切换跟随与留守$(br)▪ $(thing)潜行空手右击$()：收回原纸扎摆件（朱砂不退）$(br2)外出探险前记得令其跟随，保持在 8 格以内。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "点睛纸人",
+      "entity": "lastrites:effigy",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(h)替命护主$()：主人受致命伤时，8 格内最近一只存活纸人化灰消散，保主人回至 3 颗心并获抗性 V 与生命恢复 II！$(br)$(tip)寿衣 4 件假死可用时先触发假死$()；无法抵挡虚空或清除指令。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纸扎童子与童女",
+      "recipe": "lastrites:paper_boy",
+      "recipe2": "lastrites:paper_girl"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "点睛朱砂配方",
+      "recipe": "lastrites:cinnabar",
+      "text": "亦可在道士村民 2 级学徒处用绿宝石直接购得。"
+    }
+  ]
+}

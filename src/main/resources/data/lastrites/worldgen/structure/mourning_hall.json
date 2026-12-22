@@ -1,0 +1,22 @@
+{
+  "type": "lastrites:ritual_site",
+  "biomes": "#lastrites:mourning_hall",
+  "step": "surface_structures",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "lastrites:jiangshi",
+          "weight": 55,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    }
+  },
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "lastrites:mourning_hall",
+  "sink_depth": 4,
+  "max_slope": 5
+}

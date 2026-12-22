@@ -1,0 +1,30 @@
+{
+  "name": "Compass Scouting",
+  "icon": "lastrites:compass",
+  "category": "lastrites:start",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Three Compass Modes",
+      "text": "$(h)1. Use in Air$()$(br)Reports nearby jiangshi within 20 blocks first; otherwise locates the nearest $(thing)unlooted Graveyard, Mourning Hall, or Mortuary$() within 64 chunks, automatically skipping ruins whose chests were opened or shrines cleansed.$(br2)$(h)2. Sneak-Use in Air$()$(br)Surveys $(l:home)Feng Shui & Yin$() at the nearest sheltered bed or your feet.$(br2)$(h)3. Use on Burial Soil$()$(br)$(l:raise)Divines$() grave Yin and expected corpse grade."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Compass Recipe",
+      "recipe": "lastrites:compass",
+      "text": "Nothing detected? Travel farther. Older worlds need newly generated chunks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mortuary & Taoist",
+      "text": "$(h)Mortuary Supplies$()$(br)The chest on the right inside a Mortuary holds two biers, a suona, spirit bell, and paper girl for $(l:procession)processions$() or $(l:escort)escorting$(). $(warn)Watch the middle black coffins!$()$(br2)$(h)Taoist Villager$()$(br)Place an $(item)Incense Burner$() near an unemployed villager to unlock $(l:trade)Taoist trades$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Incense Burner Recipe",
+      "recipe": "lastrites:incense_burner",
+      "text": "Workstation for the Taoist villager, and a focal point for burning incense."
+    }
+  ]
+}

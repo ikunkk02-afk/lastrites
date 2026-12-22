@@ -1,0 +1,18 @@
+{
+  "name": "Three Sites & Night Raids",
+  "icon": "lastrites:soul_lamp",
+  "category": "lastrites:start",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Graveyard & Mourning Hall",
+      "text": "$(h)Graveyard$()$(br)Spawns in plains, meadow, savanna, snowy plains, forest, dark forest, taiga, and swamp. Check the entrance chest and dig beneath the rear black coffin for a crypt chest.$(br2)$(h)Mourning Hall$()$(br)Spawns in plains, meadow, forest, birch forest, dark forest, taiga, savanna, and snowy plains. A double chest hides directly under the red coffin."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mortuary & Haunted Coffins",
+      "text": "$(h)Mortuary$()$(br)Shares biomes with the Mourning Hall. Twin coffin aisles line the hall, with a supply chest on the right inside the entrance.$(br2)$(h)Haunted Coffins$()$(br)Structure coffins (graveyard black, hall red, mortuary middle pair) burst open at night within 14 blocks or immediately if opened at night. $(item)Close and nail them shut by day$() to lock them down."
+    }
+  ]
+}

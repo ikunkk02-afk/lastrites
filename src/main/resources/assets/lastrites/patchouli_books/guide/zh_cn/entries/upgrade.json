@@ -1,0 +1,30 @@
+{
+  "name": "下界合金升级",
+  "icon": "lastrites:ritual_upgrade_template",
+  "category": "lastrites:arms",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "法剑升级模板",
+      "text": "用原版下界合金升级锻造模板、朱砂、纸元宝各一份无序合成$(thing)法剑升级模板$()。$(br2)每次升级消耗一张模板；可先用 7 颗钻石、1 块下界岩与 1 张模板复制为两张，省去重复寻找原版模板的麻烦。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "制作与复制模板",
+      "recipe": "lastrites:ritual_upgrade_template",
+      "recipe2": "lastrites:duplicate_ritual_template"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "锻造台升级",
+      "text": "在锻造台依次放入：$(item)法剑升级模板 + 钻石法剑 + 下界合金锭$()。$(br2)升级后$(thing)完整保留附魔、命名与已损耐久$()，并附带$(item)防火耐岩浆$()特性。$(br2)$(warn)注意$()：不可用原版模板直接升级法剑，也不可用原版下界合金剑直接合成。"
+    },
+    {
+      "type": "patchouli:smithing",
+      "title": "下界合金法剑锻造",
+      "recipe": "lastrites:netherite_sword",
+      "recipe2": "lastrites:netherite_cash_sword"
+    }
+  ]
+}

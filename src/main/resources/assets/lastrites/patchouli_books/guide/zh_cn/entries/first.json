@@ -1,0 +1,19 @@
+{
+  "name": "第一夜",
+  "icon": "lastrites:sword",
+  "category": "lastrites:start",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "初入夜幕",
+      "text": "白天先备好食物，做一把$(thing)桃木剑$()和几张$(thing)镇尸符$()（符纸施放$(item)不消耗$()，有 1 秒冷却）。$(br2)缺红石时，去平原找残墙、石狮和引魂灯，荒冢入口箱里自带桃木剑与镇尸符。$(br2)▪ 备齐后前往$(l:shrine)荒冢镇魂$()$(br)▪ 升级材质见$(l:blades)法剑与锻造$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "桃木剑与镇尸符",
+      "recipe": "lastrites:sword",
+      "recipe2": "lastrites:talisman"
+    }
+  ]
+}

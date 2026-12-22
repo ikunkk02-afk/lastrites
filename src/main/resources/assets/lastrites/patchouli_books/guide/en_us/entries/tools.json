@@ -1,0 +1,30 @@
+{
+  "name": "Surviving Ambush",
+  "icon": "lastrites:ink_box",
+  "category": "lastrites:spirits",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Interrupts, Wards & Cure",
+      "text": "$(h)Gong$(): knocks back undead within 6 blocks (4 dmg + slow) and cancels jiangshi lunges.$(br2)$(h)Ink Line Reel$(): click two blocks (≤ 12 apart) for a 15s ward line, or use in air for a quick 10s barrier. Undead touching it take damage, knockback, slow, and strike cancel!$(br2)$(h)Glutinous Rice (Consumed)$(): cures Poison/Wither/Hunger/Nausea on self & allies (3b) and burns undead (6 dmg vs jiangshi)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Gong & Ink Line Reel",
+      "recipe": "lastrites:gong",
+      "recipe2": "lastrites:ink_box"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bagua Mirror & Coffin Nail",
+      "text": "$(h)Bagua Mirror$(): 10-block solar beam hitting up to 3 undead (5 dmg + 4s fire; $(thing)8 dmg + 6s fire in direct daylight$(), plus +2 dmg / +2s with Taoist 4pc).$(br2)$(h)Coffin Nail (Consumed)$(): besides sealing coffins, strike undead within 4.5 blocks—5 dmg + heavy slow, or $(thing)10 crit dmg + 3s extended seal on sealed foes!$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Rice & Bagua Mirror",
+      "recipe": "lastrites:rice",
+      "recipe2": "lastrites:mirror"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "入殓、卧棺与安葬",
+  "icon": "lastrites:coffin_pine",
+  "category": "lastrites:rites",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "入殓与拆棺保护",
+      "text": "远离住宅挖一个 $(thing)宽 2、长 3、深 2$() 的平底坑，底层放任意普通棺材。空手开盖，持署名遗体右击空棺入殓，再空手点击合盖。$(br2)棺内有人、已有遗体或闹鬼时不可入殓；入殓人偶仅为摆件。$(item)拆除含遗体的棺材会安全掉落裹尸布包$()，放心迁葬。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "松木棺与棺材钉",
+      "recipe": "lastrites:coffin_pine",
+      "recipe2": "lastrites:nail"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "封棺安葬与卧棺休息",
+      "text": "$(h)普通安葬$()$(br)合盖后持$(item)棺材钉$()封棺，覆满六格泥土并立碑即成，无需摇铃。起钉需露出棺盖后$(thing)潜行空手右击$()（返还棺钉）。$(br2)$(h)卧棺休息$()$(br)开盖后空手右击$(item)枕头一端$()可躺入空棺，点击别处可在棺内开合棺盖，按潜行键起身！搭配$(l:set_burial)寿衣 2 件$()可迅速回血祛毒脱战。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "墓碑与线香束",
+      "recipe": "lastrites:stone",
+      "recipe2": "lastrites:incense"
+    }
+  ]
+}

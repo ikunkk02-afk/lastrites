@@ -1,0 +1,24 @@
+{
+  "name": "lastrites.guide.title",
+  "landing_text": "lastrites.guide.intro",
+  "subtitle": "lastrites.guide.subtitle",
+  "use_resource_pack": true,
+  "show_progress": false,
+  "book_texture": "lastrites:textures/gui/guide_book.png",
+  "filler_texture": "lastrites:textures/gui/guide_filler.png",
+  "crafting_texture": "lastrites:textures/gui/guide_crafting.png",
+  "model": "lastrites:guide_book",
+  "header_color": "7B2219",
+  "nameplate_color": "F8DF9C",
+  "text_color": "33241D",
+  "link_color": "135D58",
+  "link_hover_color": "B13B24",
+  "text_overflow_mode": "RESIZE",
+  "macros": {
+    "$(thing)": "$(#9C2B1E)",
+    "$(item)": "$(#155E58)",
+    "$(warn)": "$(#A81E1E)",
+    "$(tip)": "$(#7E5210)",
+    "$(h)": "$(l)$(#7B2219)"
+  }
+}

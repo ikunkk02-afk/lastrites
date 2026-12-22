@@ -1,0 +1,41 @@
+{
+  "name": "Auspicious Homes",
+  "icon": "lastrites:paper_boat",
+  "category": "lastrites:living",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Sheltered Bed & Range",
+      "text": "$(h)Valid House$()$(br)Place a bed with a solid roof 2–7 blocks above its head and walls, doors, or windows on at least 3 of 4 cardinal sides within 8 blocks (one block above the head).$(br2)Sneak-use a $(item)Compass$() in air to verify the survey point is on the bed head.$(br2)$(h)Aura Range$(): ±7 XZ, ±3 Y, ≤ 8 blocks from the bed head; refreshes every 5s, lingers 7s."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Blessing Tiers",
+      "text": "Feng Shui and Yin are scanned within ±6 XZ, ±3 Y of the survey point (hills separately):$(br2)▪ $(item)Auspicious$() (Fortune ≥ 40, Yin < 50): $(thing)Haste I + Luck I$()$(br)▪ $(item)Blessed$() (Fortune ≥ 70, Yin < 50): adds $(thing)Regeneration I$()$(br2)$(warn)Yin ≥ 50$() halts blessings and emits soul particles at the bed!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Quick 75-Fortune Setup",
+      "text": "4+ water (+25) and 6+ flowers/leaves (+20) give 45 Fortune. Add Feng Shui papercraft (each type counts once):$(br)▪ $(item)Ward Pagoda$(): Fortune +10, Yin −15$(br)▪ $(item)Lotus Lamp$(): Fortune +10, Yin −10, Light 9$(br)▪ $(item)Sailboat$(): Fortune +10 near water$(br)▪ $(item)Treasure Chest$(): Fortune +10$(br2)Water + plants + pagoda + lotus + boat = 75! Recheck Yin at night."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Pagoda & Lotus Lamp",
+      "recipe": "lastrites:paper_pagoda",
+      "recipe2": "lastrites:paper_lotus"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Sailboat & Guardian Lion",
+      "recipe": "lastrites:paper_boat",
+      "recipe2": "lastrites:lion"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Spirit Gate & Yin Sedan",
+      "recipe": "lastrites:paper_gate",
+      "recipe2": "lastrites:paper_sedan"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "lastrites:ritual_site",
+  "biomes": "#lastrites:mortuary",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "lastrites:mortuary",
+  "sink_depth": 4,
+  "max_slope": 5
+}

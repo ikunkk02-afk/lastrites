@@ -1,0 +1,58 @@
+{
+  "name": "Jiangshi Bestiary",
+  "icon": "lastrites:king_jiangshi_spawn_egg",
+  "category": "lastrites:spirits",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Spawns & Weaknesses",
+      "text": "$(h)Natural Spawns$()$(br)▪ $(thing)Jiangshi$(): spawns across Overworld & caves at night, with $(item)heavily boosted spawns in Mineshafts (Y ≤ 64)$()!$(br)▪ $(thing)White, Black, Leaper$(): also spawn rarely in the wild.$(br)▪ $(warn)Jiangshi King$(): never spawns naturally—only raised via high-Yin $(l:raise)burial$()!$(br2)$(h)Weaknesses$(): burn in direct sunlight (unless wearing headgear); all can be sealed & escorted."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Jiangshi",
+      "entity": "lastrites:jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)20 HP · 3 Atk · 1 Paper Ingot$()$(br)Found in graveyards, halls, mortuaries, mineshafts, and night wilds. Interrupt its raised-arm lunge with a gong, blood, or ink line."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "White Jiangshi",
+      "entity": "lastrites:white_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)26 HP · 4 Atk · 1 Armor · 1 Ingot$()$(br)Raised at 0–39 Yin or met in the wild. Its claw strikes inflict brief Slowness."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Black Jiangshi",
+      "entity": "lastrites:black_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)38 HP · 6 Atk · 8 Armor · 2 Ingots$()$(br)Armored and knockback-resistant, raised at 40–59 Yin. Deals heavy knockback—seal it first."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Leaping Jiangshi",
+      "entity": "lastrites:leaper_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)48 HP · 7 Atk · 4 Armor · 3 Ingots$()$(br)Fast mover raised at 60–79 Yin. Pounces from mid-range—lay an ink line before engaging."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Jiangshi King",
+      "entity": "lastrites:king_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)100 HP · 10 Atk · 12 Armor · 6 Ingots$()$(br)Exclusive to 80+ Yin burial! High knockback resistance and a periodic soul-fire roar that knocks players back and applies Weakness."
+    }
+  ]
+}

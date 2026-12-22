@@ -1,0 +1,28 @@
+{
+  "name": "Divination & Raising",
+  "icon": "lastrites:coffin_black",
+  "category": "lastrites:spirits",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Burial & Soil Survey",
+      "text": "Place shrouded remains in a coffin as in $(l:coffin)Burial$(), close the lid, and $(warn)do not nail it shut$(). Cover all 6 cells with dirt and leave 3 blocks of headroom above.$(br2)Use a $(item)Compass on the soil$() to preview grave Yin and resulting grade. $(tip)Night adds +20 Yin$(), so recheck after dusk."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Nighttime Summoning",
+      "text": "At night, use a $(thing)Spirit Bell on the burial soil$() to raise the remains (consumes remains on success).$(br2)$(warn)Blocked?$() Check: nighttime, non-Peaceful, mob spawning enabled, clear headroom, and fewer than 4 mod jiangshi within 16 blocks. Failed attempts keep your remains."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Four Corpse Grades",
+      "text": "Villager remains use raw Yin; $(item)player remains add +10$():$(br2)▪ $(thing)0–39 White$(): applies Slowness, drops 1 ingot$(br)▪ $(thing)40–59 Black$(): heavy armor & knockback, drops 2$(br)▪ $(thing)60–79 Leaper$(): mid-range pounce, drops 3$(br)▪ $(thing)80+ King$(): roaring shockwave + Weakness, drops 6$(br2)See $(l:bestiary)Bestiary$() for full stats & 3D previews."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Raising a Jiangshi King",
+      "text": "Pick a dark spot far from home (swamp / dark forest / underground helps):$(br)▪ Night (+20) + Low block light (+10)$(br)▪ 5 Soul Sand/Soil (+20)$(br)▪ Paper Spirit Gate (+15) + Paper Sedan (+10)$(br)▪ Nearby Gravestone (+10)$(br2)Total: 85 Yin—even villager remains become a $(thing)Jiangshi King$()! $(warn)Avoid lions, pagodas, and lotus lamps$()."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "寿衣 · 假死",
+  "icon": "lastrites:burial_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "套装效果",
+      "text": "$(h)2 件效果$()$(br)躺入棺材时快速回血、净化中毒/凋零/虚弱/饥饿/黑暗，且 12 格内怪物停止锁定你。$(br2)$(h)4 件效果$()$(br)$(thing)假死护命$()（5 分钟冷却）：抵挡致命伤留 1 颗心并隐身脱战；若仍阵亡，所立墓碑$(item)永不起尸$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "寿帽与寿衫",
+      "recipe": "lastrites:burial_helmet",
+      "recipe2": "lastrites:burial_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "寿裤与寿鞋",
+      "recipe": "lastrites:burial_leggings",
+      "recipe2": "lastrites:burial_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "实战搭配",
+      "entries": [
+        "lastrites:guardian",
+        "lastrites:coffin",
+        "lastrites:haunting"
+      ],
+      "text": "假死冷却就绪时优先于纸人替死触发，与纸人叠加构成双重保命防线！支持饰品栏穿戴。"
+    }
+  ]
+}

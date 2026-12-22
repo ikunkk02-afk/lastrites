@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GCG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "C": {
+      "item": "lastrites:candle"
+    }
+  },
+  "result": {
+    "id": "lastrites:votive",
+    "count": 2
+  }
+}

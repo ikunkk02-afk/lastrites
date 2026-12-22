@@ -1,0 +1,20 @@
+{
+  "variants":{
+    "facing=north":{
+      "model":"lastrites:block/paper_house",
+      "y":0
+    },
+    "facing=east":{
+      "model":"lastrites:block/paper_house",
+      "y":90
+    },
+    "facing=south":{
+      "model":"lastrites:block/paper_house",
+      "y":180
+    },
+    "facing=west":{
+      "model":"lastrites:block/paper_house",
+      "y":270
+    }
+  }
+}

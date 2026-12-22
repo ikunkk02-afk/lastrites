@@ -1,0 +1,35 @@
+{
+  "name": "清代官服 · 潜行",
+  "icon": "lastrites:official_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "套装效果",
+      "text": "$(h)2 件效果$()$(br)亡灵对你的侦测范围降低 $(thing)40%$()。$(br2)$(h)4 件效果$()$(br)只要不主动攻击，僵尸与各类亡灵$(thing)不会主动仇恨你$()，并附带轻盈跳跃提升 I。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "顶戴官帽与补服",
+      "recipe": "lastrites:official_helmet",
+      "recipe2": "lastrites:official_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "官袍下摆与官靴",
+      "recipe": "lastrites:official_leggings",
+      "recipe2": "lastrites:official_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "实战搭配",
+      "entries": [
+        "lastrites:ruins",
+        "lastrites:escort",
+        "lastrites:clothes"
+      ],
+      "text": "夜间潜入荒冢、灵堂、义庄摸棺底箱或从容赶尸时的绝佳伪装。支持饰品栏穿戴。"
+    }
+  ]
+}

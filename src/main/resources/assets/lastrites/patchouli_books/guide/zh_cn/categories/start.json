@@ -1,0 +1,6 @@
+{
+  "name": "寻访遗迹",
+  "description": "$(l:first)备剑与符$()，再用$(l:search)罗盘$()寻踪。$(br2)荒冢看祭坛，灵堂找棺底，义庄取抬棺架；遗迹还藏有四张$(l:music)古乐唱片$()。",
+  "icon": "lastrites:compass",
+  "sortnum": 0
+}

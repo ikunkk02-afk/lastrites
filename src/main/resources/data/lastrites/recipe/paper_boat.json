@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" P ","PXP","S S"],"key":{"P":{"item":"minecraft:paper"},"S":{"item":"minecraft:stick"},"X":{"item":"minecraft:oak_boat"}},"result":{"id":"lastrites:paper_boat"}}

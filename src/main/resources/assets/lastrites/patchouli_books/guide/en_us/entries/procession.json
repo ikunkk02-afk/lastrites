@@ -1,0 +1,29 @@
+{
+  "name": "Funeral Procession",
+  "icon": "lastrites:bier",
+  "category": "lastrites:rites",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Lifting & Riders",
+      "text": "Two players holding Biers stand ~5 blocks apart at opposite ends and click the same closed, unhaunted coffin within $(thing)20 seconds$(). A 3rd and 4th bearer may join by clicking the lifted bier.$(br2)$(item)Ride Along$(): If a player lies inside and closes the lid first, $(thing)bearers carry them inside the moving coffin$() and return them cleanly on landing!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Bier & Suona",
+      "recipe": "lastrites:bier",
+      "recipe2": "lastrites:suona"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Music, Lowering & Rites",
+      "text": "Keep holding the Bier while walking. Someone must play a $(item)Suona$() within 10 blocks (two-player trick: offhand the Bier, play Suona in main hand).$(br2)At least 6 blocks from start, leave a clear $(thing)2 × 3 solid floor$() (or 1–3 deep pit) and sneak to lower.$(br2)Place a gravestone within 4 blocks of the front corner and use $(item)Incense$() on the closed coffin to complete the rite!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Troubleshooting",
+      "text": "$(h)Won't Lower?$()$(br)Clear grass, water, or obstacles and verify all 6 floor blocks are sturdy. If a bearer disconnects or drifts apart, the bier pauses in place.$(br2)Clear the ground below and $(thing)sneak-click empty-handed$() to retry lowering, or have two bearers click with Biers to lift again.$(br2)Cover with dirt after completion if desired."
+    }
+  ]
+}

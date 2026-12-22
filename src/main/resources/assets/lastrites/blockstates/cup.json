@@ -1,0 +1,20 @@
+{
+  "variants":{
+    "facing=north":{
+      "model":"lastrites:block/cup",
+      "y":0
+    },
+    "facing=east":{
+      "model":"lastrites:block/cup",
+      "y":90
+    },
+    "facing=south":{
+      "model":"lastrites:block/cup",
+      "y":180
+    },
+    "facing=west":{
+      "model":"lastrites:block/cup",
+      "y":270
+    }
+  }
+}

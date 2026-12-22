@@ -1,0 +1,29 @@
+{
+  "name": "Feng Shui & Yin Ledger",
+  "icon": "lastrites:paper_pagoda",
+  "category": "lastrites:living",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Fortune Bonuses (0–100)",
+      "text": "▪ 4+ Water blocks: $(item)+25$()$(br)▪ 6+ Leaves/Flowers/Saplings: $(item)+20$()$(br)▪ Dirt/stone slope ≥ 3 blocks higher, 9 blocks away cardinally: $(item)+20$()$(br)▪ Block light ≥ 7: $(item)+10$()$(br)▪ Pagoda / Lotus / Treasury / Wet Boat: $(item)+10 each$() (once per type)$(br)▪ Guardian Lion: $(item)+5 each$() (up to 2)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Yin Sources & Wards",
+      "text": "$(h)Yin Sources$()$(br)▪ Gravestone / Grave / Haunted Coffin: Fortune −10, Yin +10 each (up to 3)$(br)▪ Soul Sand/Soil: +4 each (up to 5)$(br)▪ Paper Spirit Gate +15, Yin Sedan +10$(br2)$(h)Yin Wards$()$(br)▪ Guardian Lion: −10 each (up to 2)$(br)▪ Ward Pagoda −15, Lotus Lamp −10"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Time, Light & Biomes",
+      "text": "$(h)Environmental Yin$()$(br)▪ Night +20, Thunderstorm +10$(br)▪ Block light < 5, Sky light < 4, or Y < sea level − 12: +10 each$(br)▪ Swamp, Mangrove Swamp, Dark Forest: +10$(br)▪ Deep Dark, Soul Sand Valley: +20$(br2)Use high Yin away from home for $(l:raise)corpse raising$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Treasure Chest & Lotus",
+      "recipe": "lastrites:paper_treasury",
+      "recipe2": "lastrites:paper_lotus"
+    }
+  ]
+}

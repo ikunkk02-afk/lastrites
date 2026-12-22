@@ -1,0 +1,6 @@
+{
+  "name": "五套衣冠",
+  "description": "同套穿两件起效，四件再添本领。$(br2)支持 $(item)Curios / Accessories$() 饰品栏，不占护甲槽也可激活套装！",
+  "icon": "lastrites:taoist_helmet",
+  "sortnum": 6
+}

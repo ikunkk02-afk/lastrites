@@ -1,0 +1,31 @@
+{
+  "name": "纸宅、纸马与花轿",
+  "icon": "lastrites:paper_house",
+  "category": "lastrites:hall",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "祭祀纸扎与风水纸扎",
+      "text": "纸宅、纸马、纸轿与纸扎桌椅皆可摆放陈设，也可投入$(l:burn)焚纸火盆$()换取上档/中档增益。$(br2)$(warn)注意区分$()：$(thing)纸轿$()用于陈设与焚化，而下页的$(thing)纸扎花轿$()摆放后会使周围阴气 +10（用于$(l:raise)阴宅养尸$()）。$(br2)风水六大纸扎详见$(l:home)阳宅入门$()与$(l:survey)细则$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纸宅与纸马",
+      "recipe": "lastrites:paper_house",
+      "recipe2": "lastrites:paper_horse"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纸轿与纸扎花轿",
+      "recipe": "lastrites:paper_chair",
+      "recipe2": "lastrites:paper_sedan"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纸扎桌椅与纸扎财箱",
+      "recipe": "lastrites:paper_furniture",
+      "recipe2": "lastrites:paper_treasury"
+    }
+  ]
+}

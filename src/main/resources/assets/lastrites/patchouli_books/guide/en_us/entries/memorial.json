@@ -1,0 +1,34 @@
+{
+  "name": "Graves, Portraits & Incense",
+  "icon": "lastrites:photo",
+  "category": "lastrites:rites",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Engraving & Portraits",
+      "text": "$(h)Engrave Gravestone$()$(br)After claiming drops, click empty-handed (sneak-click if haunted) to write up to 4 lines in vertical or horizontal layout with 4 ink colors.$(br2)$(h)Memorial Portrait$()$(br)Click empty-handed to enter a username (or use the Self / Default buttons)—or right-click with a $(item)Player Head$() to apply their monochrome portrait instantly!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Portrait & Altar",
+      "recipe": "lastrites:photo",
+      "recipe2": "lastrites:altar"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Incense Sanctuary",
+      "text": "$(h)Block Incense (Consumed)$()$(br)Use $(item)Incense$() on an $(thing)Incense Burner, Altar, Tablet, Gravestone, or Grave$() for a 30s sanctuary (45s with Mourning 2pc):$(br)▪ Players within 10 blocks gain Regeneration;$(br)▪ Undead within 10 blocks are slowed, and chasing undead within 5 blocks are pushed back!$(br2)$(h)In Hand$(): use in air for 6s Regeneration & 6-block slow."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related",
+      "entries": [
+        "lastrites:burn",
+        "lastrites:coffin",
+        "lastrites:set_mourning"
+      ],
+      "text": "White Mourning Garb boosts incense duration and aura reach."
+    }
+  ]
+}

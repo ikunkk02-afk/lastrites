@@ -1,0 +1,35 @@
+{
+  "name": "Burial · Feign Death",
+  "icon": "lastrites:burial_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonuses",
+      "text": "$(h)2 Pieces$()$(br)Lying in a coffin rapidly heals, clears Poison/Wither/Weakness/Hunger/Darkness, and drops monster aggro within 12 blocks.$(br2)$(h)4 Pieces$()$(br)$(thing)Feign Death$() (5m CD) cheats lethal damage at 1 heart with Invisibility; death graves $(item)never haunt$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Headwear & Robe",
+      "recipe": "lastrites:burial_helmet",
+      "recipe2": "lastrites:burial_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Leggings & Shoes",
+      "recipe": "lastrites:burial_leggings",
+      "recipe2": "lastrites:burial_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Synergies",
+      "entries": [
+        "lastrites:guardian",
+        "lastrites:coffin",
+        "lastrites:haunting"
+      ],
+      "text": "Triggers before Paper Effigy sacrifice when off cooldown for double life insurance! Supports accessory slots."
+    }
+  ]
+}

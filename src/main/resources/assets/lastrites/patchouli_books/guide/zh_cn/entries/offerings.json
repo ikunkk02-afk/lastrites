@@ -1,0 +1,30 @@
+{
+  "name": "符纸与纸元宝",
+  "icon": "lastrites:ingot",
+  "category": "lastrites:arms",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "五种纸符法术",
+      "text": "瞄准亡灵对空右击施放，$(item)施法不消耗物品$()（冷却 1 秒，道袍 2 件缩至 0.8 秒）：$(br2)▪ $(thing)镇尸符$()：10 格/1 目标/6 伤，贴额定身 5 秒（道袍 4 件 7 秒）。$(br)▪ $(thing)黄符纸$()：8 格/2 目标/4 伤，发光 2.5 秒。$(br)▪ $(thing)冥币$()：8 格/3 目标/4 伤，虚弱 3 秒。$(br)▪ $(thing)方孔纸钱$()：6 格/5 目标/3 伤，扇形群攻。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "黄符纸与冥币",
+      "recipe": "lastrites:paper",
+      "recipe2": "lastrites:banknote"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "纸元宝与供奉",
+      "text": "▪ $(thing)纸元宝$()：7 格/1 目标/7 伤，强力击退。$(br2)五颗金粒配三张方孔纸钱即可合成两枚，正好足够净化一座$(l:shrine)镇魂坛$()。$(br2)若计划制作$(l:upgrade)法剑升级模板$()、在$(l:burn)火盆$()焚化换三档增益，或卖给 3 级$(l:trade)道士$()换绿宝石，记得多留几枚。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纸元宝与方孔纸钱",
+      "recipe": "lastrites:ingot",
+      "recipe2": "lastrites:joss"
+    }
+  ]
+}

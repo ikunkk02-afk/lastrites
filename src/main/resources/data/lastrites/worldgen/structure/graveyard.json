@@ -1,0 +1,22 @@
+{
+  "type": "lastrites:ritual_site",
+  "biomes": "#lastrites:graveyard",
+  "step": "surface_structures",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "lastrites:jiangshi",
+          "weight": 85,
+          "minCount": 1,
+          "maxCount": 3
+        }
+      ]
+    }
+  },
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "lastrites:graveyard",
+  "sink_depth": 4,
+  "max_slope": 5
+}

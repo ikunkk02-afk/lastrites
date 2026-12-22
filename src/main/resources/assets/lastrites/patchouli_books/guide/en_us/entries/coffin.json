@@ -1,0 +1,30 @@
+{
+  "name": "Burial & Resting",
+  "icon": "lastrites:coffin_pine",
+  "category": "lastrites:rites",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Interring Remains",
+      "text": "Dig a $(thing)2 × 3, 2-deep$() flat pit away from home and place any normal coffin. Open it, use Shrouded Remains inside, then close the lid.$(br2)Occupied, haunted, or already-filled coffins refuse remains. $(item)Breaking a filled coffin safely drops the remains$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Pine Coffin & Nail",
+      "recipe": "lastrites:coffin_pine",
+      "recipe2": "lastrites:nail"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sealing & Lying Down",
+      "text": "$(h)Peaceful Burial$()$(br)Nail the closed lid with a $(item)Coffin Nail$(), cover all 6 cells with dirt, and set a gravestone. To pry the nail out, expose the lid and $(thing)sneak-click with an empty hand$().$(br2)$(h)Resting Inside$()$(br)Open an empty coffin and click the $(item)pillow end$() empty-handed to lie down; click elsewhere to toggle the lid from inside, sneak to rise. Pairs with $(l:set_burial)Burial 2pc$()!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Gravestone & Incense",
+      "recipe": "lastrites:stone",
+      "recipe2": "lastrites:incense"
+    }
+  ]
+}

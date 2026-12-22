@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "lastrites:ritual_upgrade_template"
+  },
+  "base": {
+    "item": "lastrites:diamond_sword"
+  },
+  "addition": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "lastrites:netherite_sword"
+  }
+}

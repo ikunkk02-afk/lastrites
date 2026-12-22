@@ -1,0 +1,6 @@
+{
+  "name": "Exorcism & Bestiary",
+  "description": "$(l:tools)Defense$() · $(l:escort)Escort$() · $(l:bestiary)Bestiary$()$(br2)Snap ink lines to hold doors, seal jiangshi to lead or slay them.",
+  "icon": "lastrites:bell",
+  "sortnum": 2
+}

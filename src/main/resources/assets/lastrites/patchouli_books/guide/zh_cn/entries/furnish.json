@@ -1,0 +1,55 @@
+{
+  "name": "布置一间灵堂",
+  "icon": "lastrites:tablet",
+  "category": "lastrites:hall",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "灵堂陈设与光源",
+      "text": "进门留出中轴通道，尽头摆供桌、灵位与$(l:memorial)遗像$()，桌前留空方便上香与焚纸。$(br2)$(h)自发光陈设$()$(br)▪ 亮度 12：长明灯、焚纸火盆、白灯笼、引魂灯$(br)▪ 亮度 9：白蜡烛、纸扎莲花灯$(br2)陈设可自由搭配，不仅美观，也可照亮阳宅助力$(l:home)风水光照加分$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "灵位与奠字牌",
+      "recipe": "lastrites:tablet",
+      "recipe2": "lastrites:memorial"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "供果盘与祭酒杯",
+      "recipe": "lastrites:fruit",
+      "recipe2": "lastrites:cup"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "白蜡烛与长明灯",
+      "recipe": "lastrites:candle",
+      "recipe2": "lastrites:votive"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "白布帷幔与挽联",
+      "recipe": "lastrites:drape",
+      "recipe2": "lastrites:elegy"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "素白与彩纸花圈",
+      "recipe": "lastrites:wreath_white",
+      "recipe2": "lastrites:wreath_color"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "白灯笼与引魂灯",
+      "recipe": "lastrites:lantern",
+      "recipe2": "lastrites:soul_lamp"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "入殓人偶与僵尸摆件",
+      "recipe": "lastrites:deceased",
+      "recipe2": "lastrites:jiangshi"
+    }
+  ]
+}

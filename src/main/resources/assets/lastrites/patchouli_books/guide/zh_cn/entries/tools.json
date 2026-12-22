@@ -1,0 +1,30 @@
+{
+  "name": "遇袭怎么办",
+  "icon": "lastrites:ink_box",
+  "category": "lastrites:spirits",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "打断、拦线与解毒",
+      "text": "$(h)铜锣$()：震退 6 格亡灵（4 伤+减速）并打断僵尸扑击。$(br2)$(h)墨斗$()：右击两处方块（间距 ≤ 12 格）弹 15 秒朱砂墨线守门；对空右击急弹 10 秒防线。亡灵触线即受伤、减速、击退并被打断扑击！$(br2)$(h)糯米（消耗）$()：驱散自身与 3 格队友的中毒、凋零、饥饿、反胃，并灼伤前方 6 格亡灵（对僵尸 6 伤）。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "铜锣与墨斗",
+      "recipe": "lastrites:gong",
+      "recipe2": "lastrites:ink_box"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "八卦镜与棺材钉",
+      "text": "$(h)八卦镜$()：发射 10 格阳火光束至多灼烧 3 只亡灵（5 伤+燃 4 秒；$(thing)白天见天时升至 8 伤+燃 6 秒$()，道袍 4 件再加 2 伤与 2 秒）。$(br2)$(h)棺材钉（消耗）$()：除封棺外，对 4.5 格内亡灵右击可近距钉击——未贴符 5 伤并强减速，$(thing)对已贴符目标暴击 10 伤并延长定身 3 秒！$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "糯米与八卦镜",
+      "recipe": "lastrites:rice",
+      "recipe2": "lastrites:mirror"
+    }
+  ]
+}

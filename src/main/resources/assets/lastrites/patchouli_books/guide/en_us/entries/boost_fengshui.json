@@ -1,0 +1,28 @@
+{
+  "name": "How to Raise Feng Shui",
+  "icon": "lastrites:paper_treasury",
+  "category": "lastrites:living",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Step 1: Verify Your House",
+      "text": "Before decorating, make sure your bed qualifies as a sheltered home:$(br)▪ Solid roof $(thing)2–7 blocks$() above the bed head;$(br)▪ Walls, doors, or windows on at least $(thing)3 cardinal sides$() within 8 blocks (1 block above the bed head);$(br)▪ $(item)Sneak-use a Compass$() in air to confirm the survey point is on the bed head.$(br2)$(tip)Place all boosts within ±6 XZ, ±3 Y of the bed head$() (hills check 9 blocks out)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Step 2: Free 75-Point Setup",
+      "text": "Reach $(thing)75 Fortune (Blessed)$() using natural terrain alone:$(br)▪ $(item)Water (+25)$(): at least 4 water blocks within 6 blocks (pond or riverbank);$(br)▪ $(item)Greenery (+20)$(): 6+ flowers, saplings, or leaf blocks;$(br)▪ $(item)Hill (+20)$(): build against a hill or pile dirt/stone ≥ 3 blocks higher, $(thing)9 blocks away$() cardinally;$(br)▪ $(item)Light (+10)$(): reach block light ≥ 7 at the bed head."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Step 3: Papercraft & Lions",
+      "text": "Push toward $(thing)100 Fortune$() with crafted wards (each papercraft type counts once):$(br)▪ $(item)Paper Ward Pagoda$(): Fortune +10, Yin −15$(br)▪ $(item)Paper Lotus Lamp$(): Fortune +10, Yin −10 (Light 9 helps hit the light bonus too!)$(br)▪ $(item)Paper Sailboat$(): Fortune +10 near water$(br)▪ $(item)Paper Treasure Chest$(): Fortune +10$(br)▪ $(item)Guardian Lion$(): Fortune +5, Yin −10 each (up to 2)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Step 4: Keep Yin Under 50",
+      "text": "$(warn)High Fortune but no buffs?$() Check penalties and Yin:$(br)▪ $(warn)Remove Yin sources$(): gravestones, graves, and haunted coffins each $(thing)subtract 10 Fortune and add 10 Yin$()—keep them outside 6 blocks;$(br)▪ $(warn)Night & Storms$(): night adds +20 Yin, storms +10, swamps/dark forests +10;$(br)▪ $(item)Lockdown Ward$(): $(thing)2 Lions (−20) + Pagoda (−15) + Lotus (−10) = −45 Yin$() keeps buffs active even during dark storms!$(br2)Full numbers: $(l:survey)Feng Shui Ledger$()."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:talisman",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:incense",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:joss",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:banknote",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:ingot",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:cinnabar",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:rice",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:nail",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:suona",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:bell",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:gong",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:cymbals",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:drum",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:wooden_fish",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:staff",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:mirror",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:ink_box",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:banner",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:compass",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:sword",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:taoist_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:taoist_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:taoist_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:taoist_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:mourning_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:mourning_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastrites:hemp_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.65
+        }
+      ],
+      "entries": [
+        { "type": "minecraft:item", "name": "lastrites:music_disc_dirge_first", "weight": 1 },
+        { "type": "minecraft:item", "name": "lastrites:music_disc_dirge_second", "weight": 1 },
+        { "type": "minecraft:item", "name": "lastrites:music_disc_funeral_march", "weight": 1 },
+        { "type": "minecraft:item", "name": "lastrites:music_disc_great_compassion", "weight": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Cinnabar Consecration",
+  "icon": "lastrites:cinnabar",
+  "category": "lastrites:arms",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Blade Repair & Strength",
+      "text": "Hold a $(thing)ritual sword in your offhand$() and use Cinnabar in air: restores up to 35 durability and grants 15s of Strength I. Works on all 12 blades. $(warn)Still consumed at full durability.$()$(br2)To awaken a guardian, use Cinnabar directly on a placed $(l:guardian)Paper Boy or Girl$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Revealing & Warding",
+      "text": "$(h)Scatter in Air$()$(br)Without an offhand ritual blade, deals 3 damage to undead within 5.5 blocks and marks them Glowing for 6s.$(br2)$(h)Block Ward$()$(br)Use on a $(item)Gravestone, Grave, Altar, Spirit Tablet, or any Coffin$() to drop undead aggro within 8 blocks (Glowing 6s) and pacify haunted death graves!$(br2)$(l:blades)Cinnabar Recipe$() · $(l:trade)Taoist$()"
+    }
+  ]
+}

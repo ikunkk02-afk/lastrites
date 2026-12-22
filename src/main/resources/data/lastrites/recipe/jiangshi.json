@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "RAR",
+    " B "
+  ],
+  "key": {
+    "T": {
+      "item": "lastrites:talisman"
+    },
+    "R": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "A": {
+      "item": "minecraft:armor_stand"
+    },
+    "B": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "result": {
+    "id": "lastrites:jiangshi"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "麻衣 · 探矿",
+  "icon": "lastrites:hemp_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "套装效果",
+      "text": "$(h)2 件效果$()$(br)常驻$(thing)急迫 I$() 挖掘加成、所受击退减半、装备耐久损耗减半。$(br2)$(h)4 件效果$()$(br)身处地下（Y < 56）或暗处时自动获$(thing)夜视$()且免疫黑暗与失明；受伤时震退 3.5 格内近身亡灵（5 秒冷却）。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "麻布头巾与麻衫",
+      "recipe": "lastrites:hemp_helmet",
+      "recipe2": "lastrites:hemp_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "麻裤与麻布鞋",
+      "recipe": "lastrites:hemp_leggings",
+      "recipe2": "lastrites:hemp_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "实战搭配",
+      "entries": [
+        "lastrites:bestiary",
+        "lastrites:coffin",
+        "lastrites:clothes"
+      ],
+      "text": "下废弃矿井防僵尸突袭与开挖墓穴的实用探险套装。支持饰品栏穿戴。"
+    }
+  ]
+}

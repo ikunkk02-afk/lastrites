@@ -1,0 +1,43 @@
+{
+  "name": "棺木与墓园",
+  "icon": "lastrites:coffin_red",
+  "category": "lastrites:hall",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "五式棺木与墓园布局",
+      "text": "松木、黑漆、朱漆、雕花、金丝楠木五种棺材均可$(l:coffin)入殓、卧棺与抬棺$()。玩家自制黑漆棺不会闹鬼，闹鬼取决于棺木自身状态。$(br2)墓园入口可置石墓门与镇墓石狮，门内留足 2×3 通路。$(warn)坟冢与墓碑会增加阴气$()，建墓园请远离阳宅床头。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "黑漆棺与朱漆棺",
+      "recipe": "lastrites:coffin_black",
+      "recipe2": "lastrites:coffin_red"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "雕花棺与金丝楠木棺",
+      "recipe": "lastrites:coffin_carved",
+      "recipe2": "lastrites:coffin_nanmu"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "石墓门与石供台",
+      "recipe": "lastrites:gate",
+      "recipe2": "lastrites:stone_table"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "坟冢与墓碑",
+      "recipe": "lastrites:grave",
+      "recipe2": "lastrites:stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "松木棺与镇墓石狮",
+      "recipe": "lastrites:coffin_pine",
+      "recipe2": "lastrites:lion"
+    }
+  ]
+}

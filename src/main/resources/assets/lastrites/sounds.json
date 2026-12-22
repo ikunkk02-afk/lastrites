@@ -1,0 +1,38 @@
+{
+  "music.dirge_first": {
+    "subtitle": "jukebox_song.lastrites.dirge_first",
+    "sounds": [
+      {
+        "name": "lastrites:music/dirge_first",
+        "stream": true
+      }
+    ]
+  },
+  "music.dirge_second": {
+    "subtitle": "jukebox_song.lastrites.dirge_second",
+    "sounds": [
+      {
+        "name": "lastrites:music/dirge_second",
+        "stream": true
+      }
+    ]
+  },
+  "music.funeral_march": {
+    "subtitle": "jukebox_song.lastrites.funeral_march",
+    "sounds": [
+      {
+        "name": "lastrites:music/funeral_march",
+        "stream": true
+      }
+    ]
+  },
+  "music.great_compassion": {
+    "subtitle": "jukebox_song.lastrites.great_compassion",
+    "sounds": [
+      {
+        "name": "lastrites:music/great_compassion",
+        "stream": true
+      }
+    ]
+  }
+}

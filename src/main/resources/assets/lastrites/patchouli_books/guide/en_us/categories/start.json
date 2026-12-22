@@ -1,0 +1,6 @@
+{
+  "name": "Sites & Traders",
+  "description": "Prep $(l:first)blade & seals$(), then scout with a $(l:search)compass$().$(br2)Explore three ruins for loot, trade with the Taoist, and collect four $(l:music)music discs$().",
+  "icon": "lastrites:compass",
+  "sortnum": 0
+}

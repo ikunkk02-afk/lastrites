@@ -1,0 +1,35 @@
+{
+  "name": "道袍 · 镇尸",
+  "icon": "lastrites:taoist_helmet",
+  "category": "lastrites:outfits",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "套装效果",
+      "text": "$(h)2 件效果$()$(br)法剑与法器冷却 $(thing)−20%$()，对亡灵造成伤害 $(thing)+20%$()。$(br2)$(h)4 件效果$()$(br)受亡灵伤害 $(thing)−25%$()；每秒自动净化虚弱、中毒与凋零；$(item)镇尸符定身延至 7 秒$()，$(item)八卦镜伤害 +2、灼烧 +2 秒$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "道冠与法衣",
+      "recipe": "lastrites:taoist_helmet",
+      "recipe2": "lastrites:taoist_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "道袍下摆与道履",
+      "recipe": "lastrites:taoist_leggings",
+      "recipe2": "lastrites:taoist_boots"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "实战搭配",
+      "entries": [
+        "lastrites:blades",
+        "lastrites:tools",
+        "lastrites:bestiary"
+      ],
+      "text": "挑战荒冢镇魂坛、尸王与成群僵尸的首选战斗套装。支持 Curios/Accessories 饰品栏穿戴。"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Netherite Smithing",
+  "icon": "lastrites:ritual_upgrade_template",
+  "category": "lastrites:arms",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Ritual Upgrade Template",
+      "text": "Combine a vanilla Netherite Upgrade Template, Cinnabar, and a Paper Ingot to craft the $(thing)Ritual Upgrade Template$().$(br2)Templates are consumed on use—duplicate one first with 7 Diamonds and 1 Netherrack to get two."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Craft & Duplicate Template",
+      "recipe": "lastrites:ritual_upgrade_template",
+      "recipe2": "lastrites:duplicate_ritual_template"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Smithing Table",
+      "text": "Insert $(item)Ritual Template + Diamond Ritual Sword + Netherite Ingot$() at a Smithing Table.$(br2)Upgrading $(thing)preserves enchants, custom name, and wear$(), and makes the blade $(item)fire-resistant$().$(br2)$(warn)Note:$() Vanilla templates cannot upgrade ritual blades, and vanilla netherite swords cannot be crafted into them."
+    },
+    {
+      "type": "patchouli:smithing",
+      "title": "Netherite Blade Upgrades",
+      "recipe": "lastrites:netherite_sword",
+      "recipe2": "lastrites:netherite_cash_sword"
+    }
+  ]
+}

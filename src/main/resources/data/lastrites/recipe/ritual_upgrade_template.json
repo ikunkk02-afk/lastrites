@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    {
+      "item": "lastrites:cinnabar"
+    },
+    {
+      "item": "lastrites:ingot"
+    }
+  ],
+  "result": {
+    "id": "lastrites:ritual_upgrade_template"
+  }
+}

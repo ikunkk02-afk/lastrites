@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "A A",
+    "WWW"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:apple"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "result": {
+    "id": "lastrites:fruit"
+  }
+}

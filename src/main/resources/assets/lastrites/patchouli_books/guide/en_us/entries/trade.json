@@ -1,0 +1,18 @@
+{
+  "name": "Taoist Villager",
+  "icon": "lastrites:incense_burner",
+  "category": "lastrites:start",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Novice & Apprentice",
+      "text": "Place an $(item)Incense Burner$() for an unemployed adult villager to train a $(thing)Taoist$() (5 tiers, randomized offers):$(br2)$(h)Lv 1 Novice$(): buys paper/rotten flesh; sells yellow paper, joss paper, incense, rice, candles.$(br2)$(h)Lv 2 Apprentice$(): buys bones/redstone; sells talismans, $(thing)cinnabar$(), banknotes, coffin nails, peachwood sword, lanterns, wreaths."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Higher-Tier Wares",
+      "text": "$(h)Lv 3 Journeyman$(): buys $(item)Paper Ingots$() for 4 emeralds; sells blood, ink reel, bell, wooden fish, suona, staff, brazier, altar.$(br2)$(h)Lv 4 Expert$(): sells compass, mirror, banner, percussion, $(thing)Taoist Robes$(), and $(l:music)Dirge I & II discs$().$(br2)$(h)Lv 5 Master$(): sells $(item)Iron Coin Sword$(), ornate coffins, soul lamps, biers, and $(l:music)Funeral March / Great Compassion discs$()."
+    }
+  ]
+}

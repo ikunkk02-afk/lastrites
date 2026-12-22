@@ -1,0 +1,30 @@
+{
+  "name": "Paper Arts & Ingots",
+  "icon": "lastrites:ingot",
+  "category": "lastrites:arms",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Five Reusable Arts",
+      "text": "Aim at undead and right-click. $(item)Casting does not consume the paper$() (1s cooldown, 0.8s with Taoist 2pc):$(br2)▪ $(thing)Talisman$(): 10b / 1 target / 6 dmg, freezes 5s (7s with Taoist 4pc).$(br)▪ $(thing)Yellow Paper$(): 8b / 2 targets / 4 dmg, Glowing 2.5s.$(br)▪ $(thing)Banknote$(): 8b / 3 targets / 4 dmg, Weakness 3s.$(br)▪ $(thing)Joss Paper$(): 6b / 5 targets / 3 dmg wide fan."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Yellow Paper & Banknote",
+      "recipe": "lastrites:paper",
+      "recipe2": "lastrites:banknote"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Paper Ingots",
+      "text": "▪ $(thing)Paper Ingot$(): 7b / 1 target / 7 dmg, heavy knockback.$(br2)5 Gold Nuggets + 3 Joss Paper craft two ingots—exactly enough to cleanse one $(l:shrine)Haunted Shrine$().$(br2)Keep extras for $(l:upgrade)Ritual Templates$(), top-tier $(l:burn)brazier$() buffs, or selling to a Lv 3 $(l:trade)Taoist$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Paper Ingot & Joss Paper",
+      "recipe": "lastrites:ingot",
+      "recipe2": "lastrites:joss"
+    }
+  ]
+}

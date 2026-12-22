@@ -1,0 +1,58 @@
+{
+  "name": "尸种图鉴与出没",
+  "icon": "lastrites:king_jiangshi_spawn_egg",
+  "category": "lastrites:spirits",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "出没规律与共同弱点",
+      "text": "$(h)自然出没$()$(br)▪ $(thing)清朝僵尸$()：主世界夜间与洞穴自然刷新，并在$(item)废弃矿井（Y ≤ 64）$()大量出没！$(br)▪ $(thing)白僵、黑僵、跳僵$()：同样会在野外夜间与洞穴低概率刷出。$(br)▪ $(warn)尸王$()：不进入野外刷新池，仅可通过高阴气$(l:raise)养尸$()唤醒！$(br2)$(h)共同弱点$()：惧怕直射日光（未戴帽会燃烧），皆可贴符与摇铃赶尸。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "清朝僵尸",
+      "entity": "lastrites:jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)生命 20 · 攻击 3 · 掉落 1 纸元宝$()$(br)最常见的尸祟，盘踞荒冢、灵堂、义庄与废弃矿井。扑击前有明显抬臂前摇，可用铜锣、黑狗血或墨线打断。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "白僵",
+      "entity": "lastrites:white_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)生命 26 · 攻击 4 · 护甲 1 · 掉落 1 纸元宝$()$(br)初成气候的白毛僵，养尸阴气 0～39 可得，亦可野外遭遇。爪击命中会附加短暂缓慢。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "黑僵",
+      "entity": "lastrites:black_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)生命 38 · 攻击 6 · 护甲 8 · 掉落 2 纸元宝$()$(br)体覆玄甲、抗击退强，养尸阴气 40～59 可得。攻击附带重击退，建议先用镇尸符控场。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "跳僵",
+      "entity": "lastrites:leaper_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)生命 48 · 攻击 7 · 护甲 4 · 掉落 3 纸元宝$()$(br)身法迅捷，养尸阴气 60～79 可得。会在中距离突然纵身跳扑，交战时切记提前弹好墨线。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "尸王",
+      "entity": "lastrites:king_jiangshi",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(item)生命 100 · 攻击 10 · 护甲 12 · 掉落 6 纸元宝$()$(br)仅能由阴气 ≥ 80 养尸唤醒！高抗击退，周期性发出近身魂火咆哮，震退周围玩家并施加虚弱。"
+    }
+  ]
+}

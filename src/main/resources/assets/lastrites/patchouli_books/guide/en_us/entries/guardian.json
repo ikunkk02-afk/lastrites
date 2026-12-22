@@ -1,0 +1,34 @@
+{
+  "name": "Paper Effigy Ward",
+  "icon": "lastrites:paper_girl",
+  "category": "lastrites:living",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Awakening & Commands",
+      "text": "Place a $(item)Paper Boy or Paper Girl$() on the ground and use $(thing)Cinnabar$() on it to awaken a loyal effigy.$(br2)▪ $(thing)Empty-hand click$(): toggle follow / stay$(br)▪ $(thing)Sneak + empty-hand$(): pack back into item (cinnabar not refunded)$(br2)Keep it following within 8 blocks when adventuring."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Awakened Effigy",
+      "entity": "lastrites:effigy",
+      "scale": 0.72,
+      "offset": 0.05,
+      "rotate": true,
+      "text": "$(h)Sacrifice$(): On fatal damage, the nearest living effigy within 8 blocks turns to ash, restoring you to 3 hearts with Resistance V & Regen II!$(br)$(tip)Burial 4pc Feign Death triggers first$(); cannot block void or /kill."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Paper Boy & Paper Girl",
+      "recipe": "lastrites:paper_boy",
+      "recipe2": "lastrites:paper_girl"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Cinnabar Recipe",
+      "recipe": "lastrites:cinnabar",
+      "text": "Also sold by Lv 2 Apprentice Taoist villagers."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Graveyard Shrine",
+  "icon": "lastrites:ingot",
+  "category": "lastrites:start",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Awakening the Dead",
+      "text": "Step within $(thing)12 blocks$() of the central Haunted Shrine at night. Jiangshi rise from all four sides.$(br2)Cast a $(item)Talisman$() to freeze one for 5s, then strike with a Peachwood Sword. While holding a shield, $(thing)sneak-use$() for sword arts.$(br2)Slay two jiangshi yourself to collect two $(thing)Paper Ingots$() (or craft them)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cleansing Reward",
+      "text": "Hold $(thing)at least two Paper Ingots$() in your main hand and use on the shrine. It turns into a Sea Lantern and drops an $(item)Iron Coin Sword$().$(br2)$(warn)Breaking the shrine gives no reward$(), and risen jiangshi remain hostile.$(br2)$(tip)No spawns?$() Check Peaceful difficulty, mob spawning gamerule, 2-mob local cap, and 30s wave cooldown."
+    }
+  ]
+}

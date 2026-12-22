@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#lastrites:jiangshi_wild",
+  "spawners": {
+    "type": "lastrites:jiangshi",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

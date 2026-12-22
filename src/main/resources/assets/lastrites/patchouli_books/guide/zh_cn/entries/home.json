@@ -1,0 +1,41 @@
+{
+  "name": "阳宅入门",
+  "icon": "lastrites:paper_boat",
+  "category": "lastrites:living",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "成宅条件与罗盘勘测",
+      "text": "$(h)有效床头判定$()$(br)床头上方 2～7 格须有实心顶；床头上一格高度处，东南西北至少三面能在 8 格内找到墙、门或窗。$(br2)持罗盘$(thing)潜行对空右击$()：优先测最近的有效床头，无成宅时测脚下。$(br2)$(h)生效范围$()：床头水平各 7 格、上下各 3 格且直线 ≤ 8 格，每 5 秒刷新，离开后增益续 7 秒。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "吉宅与福地增益",
+      "text": "勘测范围为测点水平各 6 格、上下各 3 格（靠山另算）。$(br2)▪ $(item)吉宅$()（风水 ≥ 40 且阴气 < 50）：$(thing)急迫 I + 幸运 I$()$(br)▪ $(item)福地$()（风水 ≥ 70 且阴气 < 50）：额外获$(thing)生命恢复 I$()$(br2)$(warn)阴气 ≥ 50$() 时增益停止刷新并在床头冒出幽魂粒子！"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "快速搭出 75 分福地",
+      "text": "四格水 (+25) + 六株花/叶 (+20) 已达 45 分吉宅；再添置风水纸扎（同类只算一次）：$(br)▪ $(item)纸扎镇煞塔$()：风水 +10，阴气 −15$(br)▪ $(item)纸扎莲花灯$()：风水 +10，阴气 −10，亮度 9$(br)▪ $(item)纸扎帆船$()：临水时风水 +10$(br)▪ $(item)纸扎财箱$()：风水 +10$(br2)水+花+塔+灯+船即达 75 分福地！夜间记得复测阴气。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "镇煞塔与莲花灯",
+      "recipe": "lastrites:paper_pagoda",
+      "recipe2": "lastrites:paper_lotus"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "纸扎帆船与镇墓石狮",
+      "recipe": "lastrites:paper_boat",
+      "recipe2": "lastrites:lion"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "鬼门关与花轿（增阴）",
+      "recipe": "lastrites:paper_gate",
+      "recipe2": "lastrites:paper_sedan"
+    }
+  ]
+}

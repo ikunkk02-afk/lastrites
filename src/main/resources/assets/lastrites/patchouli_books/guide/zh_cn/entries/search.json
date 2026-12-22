@@ -1,0 +1,30 @@
+{
+  "name": "罗盘寻踪",
+  "icon": "lastrites:compass",
+  "category": "lastrites:start",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "罗盘三用",
+      "text": "$(h)① 普通对空右击$()$(br)20 格内有僵尸时优先报尸气；否则在 64 区块内寻找最近的$(thing)未开箱荒冢、灵堂或义庄$()，自动跳过已探索开箱或净化的遗迹，并射出金色粒子指路。$(br2)$(h)② 潜行对空右击$()$(br)勘测附近有效床头或脚下的$(l:home)风水与阴气$()。$(br2)$(h)③ 右击墓土$()$(br)$(l:raise)验墓$()查看当前阴气与预计尸种。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "罗盘配方",
+      "recipe": "lastrites:compass",
+      "text": "未探得建筑时请走远些再试；旧存档需前往未探索的新区块。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "义庄与道士",
+      "text": "$(h)义庄补给$()$(br)入口右侧箱内自带两副抬棺架、唢呐、招魂铃与纸扎童女，可直接开展$(l:procession)出殡$()或$(l:escort)赶尸$()。$(warn)留神中排黑棺会闹鬼！$()$(br2)$(h)结识道士$()$(br)在村里摆一座$(item)三足香炉$()，待业村民认领后即成$(l:trade)道士$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "三足香炉配方",
+      "recipe": "lastrites:incense_burner",
+      "text": "道士村民的工作站点，也可点燃线香束安魂镇煞。"
+    }
+  ]
+}

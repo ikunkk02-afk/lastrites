@@ -1,0 +1,18 @@
+{
+  "name": "Recovery & Shrouding",
+  "icon": "lastrites:stone",
+  "category": "lastrites:rites",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Gear & Fallen Bodies",
+      "text": "Players and villagers leave a gravestone plus a physics-simulated body on death.$(br2)▪ $(thing)Empty-hand click gravestone$(): reclaims all stored drops and immediately puts the spirit to rest.$(br)▪ $(thing)Move the body$(): bodies can slide downhill or into water. Empty hand pushes; $(item)sneak + empty hand$() pulls."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Wrapping Remains",
+      "text": "Use $(thing)White Carpet$() on a player or villager body to wrap it into named $(item)Shrouded Remains$() (check your feet if full).$(br2)Reclaiming gear and shrouding are separate. Legacy death graves without a body can still be shrouded directly.$(br2)Next: $(l:coffin)Burial & Coffins$()."
+    }
+  ]
+}
