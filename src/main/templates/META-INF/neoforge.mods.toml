@@ -36,7 +36,8 @@ displayName="${mod_name}" #mandatory
 displayURL="https://github.com/ikunkk02-afk/lastrites"
 
 # A file name (in the root of the mod JAR) containing a logo for display
-#logoFile="examplemod.png" #optional
+logoFile="lastrites.png"
+logoBlur=false
 
 # A text field displayed in the mod UI
 #credits="" #optional
